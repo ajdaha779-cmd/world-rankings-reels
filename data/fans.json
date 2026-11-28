@@ -1,7 +1,7 @@
 {
  "season": "2026-W48",
  "points": {
-  "RO": 2,
+  "RO": 3,
   "TD": 1,
   "FI": 1,
   "GT": 2,
@@ -14,12 +14,12 @@
   "UZ": 1,
   "KZ": 1,
   "CA": 1,
-  "CL": 2,
+  "CL": 3,
   "JP": 1,
-  "KR": 1,
+  "KR": 2,
   "NG": 1,
   "ZA": 1,
-  "PT": 1,
+  "PT": 2,
   "NP": 1,
   "BT": 1,
   "LK": 1,
@@ -28,7 +28,7 @@
   "IQ": 1,
   "MD": 1,
   "MX": 2,
-  "NZ": 1,
+  "NZ": 2,
   "CZ": 1,
   "IN": 1,
   "AR": 1,
@@ -37,7 +37,7 @@
   "HU": 1,
   "ZW": 1,
   "ZM": 1,
-  "RW": 1,
+  "RW": 2,
   "OM": 2,
   "MK": 1,
   "ET": 1,
@@ -51,12 +51,17 @@
   "DZ": 1,
   "AF": 2,
   "IT": 1,
-  "TR": 2
+  "TR": 2,
+  "TN": 1,
+  "GB": 1,
+  "RU": 1,
+  "AT": 1,
+  "AU": 1
  },
  "fans": {
   "RO": {
    "xeroquiz": 1,
-   "itz_amarboi": 1
+   "itz_amarboi": 2
   },
   "TD": {
    "xeroquiz": 1
@@ -101,13 +106,14 @@
   },
   "CL": {
    "zyroxfx0": 1,
-   "itz_amarboi": 1
+   "itz_amarboi": 2
   },
   "JP": {
    "zyroxfx0": 1
   },
   "KR": {
-   "zyroxfx0": 1
+   "zyroxfx0": 1,
+   "itz_amarboi": 1
   },
   "NG": {
    "zyroxfx0": 1
@@ -116,7 +122,8 @@
    "zyroxfx0": 1
   },
   "PT": {
-   "zyroxfx0": 1
+   "zyroxfx0": 1,
+   "itz_amarboi": 1
   },
   "NP": {
    "zyroxfx0": 1
@@ -144,7 +151,8 @@
    "asser_rites": 1
   },
   "NZ": {
-   "zyroxfx0": 1
+   "zyroxfx0": 1,
+   "itz_amarboi": 1
   },
   "CZ": {
    "matej_vlcek2": 1
@@ -171,7 +179,7 @@
    "itz_amarboi": 1
   },
   "RW": {
-   "itz_amarboi": 1
+   "itz_amarboi": 2
   },
   "OM": {
    "lawatimaithamal": 1,
@@ -217,6 +225,21 @@
   "TR": {
    "wongyjay1995": 1,
    "avrage_ark_player": 1
+  },
+  "TN": {
+   "itz_amarboi": 1
+  },
+  "GB": {
+   "itz_amarboi": 1
+  },
+  "RU": {
+   "itz_amarboi": 1
+  },
+  "AT": {
+   "itz_amarboi": 1
+  },
+  "AU": {
+   "itz_amarboi": 1
   }
  },
  "counted": [
@@ -282,41 +305,20 @@
   "18418744645090282:leontherobloxfan_rblx:IT",
   "18418744645090282:wongyjay1995:AF",
   "18418744645090282:wongyjay1995:TR",
-  "18418744645090282:avrage_ark_player:TR"
+  "18418744645090282:avrage_ark_player:TR",
+  "17919191328507741:itz_amarboi:TN",
+  "17919191328507741:itz_amarboi:PT",
+  "17919191328507741:itz_amarboi:KR",
+  "17919191328507741:itz_amarboi:GB",
+  "17919191328507741:itz_amarboi:RW",
+  "17919191328507741:itz_amarboi:RO",
+  "17919191328507741:itz_amarboi:RU",
+  "17919191328507741:itz_amarboi:AT",
+  "17919191328507741:itz_amarboi:AU",
+  "17919191328507741:itz_amarboi:NZ",
+  "17919191328507741:itz_amarboi:CL"
  ],
  "recent": [
-  [
-   "miska_malmi",
-   "FI"
-  ],
-  [
-   "prussia_da_best_kingdom",
-   "GT"
-  ],
-  [
-   "zyroxfx0",
-   "MM"
-  ],
-  [
-   "zyroxfx0",
-   "ID"
-  ],
-  [
-   "zyroxfx0",
-   "VN"
-  ],
-  [
-   "blitzkriegwithknowledge",
-   "NO"
-  ],
-  [
-   "harry.melando",
-   "ES"
-  ],
-  [
-   "lazartodorov_2012",
-   "BG"
-  ],
   [
    "gage__f",
    "ES"
@@ -524,6 +526,38 @@
   [
    "avrage_ark_player",
    "TR"
+  ],
+  [
+   "itz_amarboi",
+   "TN"
+  ],
+  [
+   "itz_amarboi",
+   "PT"
+  ],
+  [
+   "itz_amarboi",
+   "KR"
+  ],
+  [
+   "itz_amarboi",
+   "GB"
+  ],
+  [
+   "itz_amarboi",
+   "RU"
+  ],
+  [
+   "itz_amarboi",
+   "AT"
+  ],
+  [
+   "itz_amarboi",
+   "AU"
+  ],
+  [
+   "itz_amarboi",
+   "NZ"
   ]
  ],
  "past": [
@@ -564,12 +598,14 @@
    "by": "sardvr",
    "at": "2026-11-10",
    "fans": [
-    "sardvr"
+    "sardvr",
+    "itz_amarboi"
    ],
    "cids": {
     "zoktay_16_": "18138488986635017",
     "sardvr": "17880164829632521",
-    "fritoblob": "18111403409218256"
+    "fritoblob": "18111403409218256",
+    "itz_amarboi": "17969482433981162"
    }
   },
   "IR": {
@@ -601,11 +637,13 @@
    "at": "2026-11-12",
    "fans": [
     "ay_han8136",
-    "chathatajpreet"
+    "chathatajpreet",
+    "itz_amarboi"
    ],
    "cids": {
     "ay_han8136": "17908626210668454",
-    "chathatajpreet": "18444453328176488"
+    "chathatajpreet": "18444453328176488",
+    "itz_amarboi": "18480984976140849"
    }
   },
   "AR": {
@@ -638,11 +676,13 @@
    "at": "2026-11-12",
    "fans": [
     "sumya__bn910",
-    "zyroxfx0"
+    "zyroxfx0",
+    "itz_amarboi"
    ],
    "cids": {
     "sumya__bn910": "18099526211445963",
-    "zyroxfx0": "18164025364506490"
+    "zyroxfx0": "18164025364506490",
+    "itz_amarboi": "17972600840966130"
    }
   },
   "SK": {
@@ -714,10 +754,12 @@
    "by": "wima.matt._123",
    "at": "2026-11-17",
    "fans": [
-    "wima.matt._123"
+    "wima.matt._123",
+    "itz_amarboi"
    ],
    "cids": {
-    "wima.matt._123": "18104702522386538"
+    "wima.matt._123": "18104702522386538",
+    "itz_amarboi": "18100801346411231"
    }
   },
   "BE": {
@@ -888,10 +930,12 @@
    "by": "zyroxfx0",
    "at": "2026-11-21",
    "fans": [
-    "zyroxfx0"
+    "zyroxfx0",
+    "itz_amarboi"
    ],
    "cids": {
-    "zyroxfx0": "18177364783459924"
+    "zyroxfx0": "18177364783459924",
+    "itz_amarboi": "17897223675436459"
    }
   },
   "GT": {
@@ -1024,10 +1068,12 @@
    "by": "zyroxfx0",
    "at": "2026-11-25",
    "fans": [
-    "zyroxfx0"
+    "zyroxfx0",
+    "itz_amarboi"
    ],
    "cids": {
-    "zyroxfx0": "18132133051848839"
+    "zyroxfx0": "18132133051848839",
+    "itz_amarboi": "17975232129192771"
    }
   },
   "NP": {
@@ -1105,10 +1151,12 @@
    "by": "zyroxfx0",
    "at": "2026-11-26",
    "fans": [
-    "zyroxfx0"
+    "zyroxfx0",
+    "itz_amarboi"
    ],
    "cids": {
-    "zyroxfx0": "18342160609302817"
+    "zyroxfx0": "18342160609302817",
+    "itz_amarboi": "18123155192283146"
    }
   },
   "ZW": {
@@ -1169,6 +1217,16 @@
    ],
    "cids": {
     "leontherobloxfan_rblx": "18380739784212993"
+   }
+  },
+  "TN": {
+   "by": "itz_amarboi",
+   "at": "2026-11-28",
+   "fans": [
+    "itz_amarboi"
+   ],
+   "cids": {
+    "itz_amarboi": "18084179744735780"
    }
   }
  },
