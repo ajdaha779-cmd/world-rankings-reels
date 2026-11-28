@@ -761,8 +761,7 @@
    "at": "2026-11-19",
    "fans": [
     "mujib_rahmat_ogli_",
-    "is4du11ah",
-    "wongyjay1995"
+    "is4du11ah"
    ],
    "cids": {
     "mujib_rahmat_ogli_": "17922274188455099",
@@ -818,9 +817,7 @@
    "by": "tabiki_pooyyrrrr",
    "at": "2026-11-20",
    "fans": [
-    "tabiki_pooyyrrrr",
-    "wongyjay1995",
-    "avrage_ark_player"
+    "tabiki_pooyyrrrr"
    ],
    "cids": {
     "tabiki_pooyyrrrr": "18072967049507711",
@@ -1097,8 +1094,7 @@
    "by": "zyroxfx0",
    "at": "2026-11-26",
    "fans": [
-    "zyroxfx0",
-    "asser_rites"
+    "zyroxfx0"
    ],
    "cids": {
     "zyroxfx0": "18388278178232483",
@@ -1113,16 +1109,6 @@
    ],
    "cids": {
     "zyroxfx0": "18342160609302817"
-   }
-  },
-  "CZ": {
-   "by": "matej_vlcek2",
-   "at": "2026-11-26",
-   "fans": [
-    "matej_vlcek2"
-   ],
-   "cids": {
-    "matej_vlcek2": "18138507133746865"
    }
   },
   "ZW": {
@@ -1155,88 +1141,6 @@
     "itz_amarboi": "18122877973962226"
    }
   },
-  "OM": {
-   "by": "lawatimaithamal",
-   "at": "2026-11-26",
-   "fans": [
-    "lawatimaithamal",
-    "asser_rites"
-   ],
-   "cids": {
-    "lawatimaithamal": "18156808063533708",
-    "asser_rites": "18042118703849740"
-   }
-  },
-  "BG": {
-   "by": "kotsakabgpro",
-   "at": "2026-11-26",
-   "fans": [
-    "kotsakabgpro"
-   ],
-   "cids": {
-    "kotsakabgpro": "18089628554510643"
-   }
-  },
-  "MK": {
-   "by": "kotsakabgpro",
-   "at": "2026-11-26",
-   "fans": [
-    "kotsakabgpro"
-   ],
-   "cids": {
-    "kotsakabgpro": "18185351539431356"
-   }
-  },
-  "ET": {
-   "by": "zaki27_9",
-   "at": "2026-11-27",
-   "fans": [
-    "zaki27_9"
-   ],
-   "cids": {
-    "zaki27_9": "18388204219239325"
-   }
-  },
-  "BF": {
-   "by": "nikail.b",
-   "at": "2026-11-27",
-   "fans": [
-    "nikail.b"
-   ],
-   "cids": {
-    "nikail.b": "18104901449547338"
-   }
-  },
-  "LS": {
-   "by": "nikail.b",
-   "at": "2026-11-27",
-   "fans": [
-    "nikail.b"
-   ],
-   "cids": {
-    "nikail.b": "18383472844301121"
-   }
-  },
-  "NA": {
-   "by": "nikail.b",
-   "at": "2026-11-27",
-   "fans": [
-    "nikail.b"
-   ],
-   "cids": {
-    "nikail.b": "18084387302432749"
-   }
-  },
-  "MR": {
-   "by": "nikail.b",
-   "at": "2026-11-27",
-   "fans": [
-    "nikail.b"
-   ],
-   "cids": {
-    "nikail.b": "18084387302432749"
-   }
-  },
   "TV": {
    "by": "sombrerotequilaq",
    "at": "2026-11-19",
@@ -1255,26 +1159,6 @@
    ],
    "cids": {
     "lalalincodalcaraz": "18105395600380846"
-   }
-  },
-  "EG": {
-   "by": "asser_rites",
-   "at": "2026-11-27",
-   "fans": [
-    "asser_rites"
-   ],
-   "cids": {
-    "asser_rites": "18112192736366198"
-   }
-  },
-  "SA": {
-   "by": "asser_rites",
-   "at": "2026-11-27",
-   "fans": [
-    "asser_rites"
-   ],
-   "cids": {
-    "asser_rites": "18443925100182253"
    }
   },
   "IT": {
@@ -1337,7 +1221,16 @@
   "BT",
   "LK",
   "BD",
-  "IQ"
+  "IQ",
+  "NO",
+  "MX",
+  "NZ",
+  "ZW",
+  "ZM",
+  "RW",
+  "TV",
+  "PH",
+  "IT"
  ],
  "fans_shown": [
   "AZ:sardvr",
@@ -1396,9 +1289,25 @@
   "BT:zyroxfx0",
   "LK:zyroxfx0",
   "BD:zyroxfx0",
-  "IQ:sssentinelsss"
+  "IQ:sssentinelsss",
+  "IR:itz_amarboi",
+  "AR:itz_amarboi",
+  "IN:itz_amarboi",
+  "AF:is4du11ah",
+  "BR:itz_amarboi",
+  "HU:itz_amarboi",
+  "RO:itz_amarboi",
+  "DZ:the_austrian_painter_fr",
+  "GT:da_best_femboy_fr_",
+  "CL:itz_amarboi",
+  "NO:zyroxfx0",
+  "MX:zyroxfx0",
+  "NZ:zyroxfx0",
+  "ZW:itz_amarboi",
+  "ZM:itz_amarboi",
+  "RW:itz_amarboi"
  ],
- "map_at": "2026-11-26T17:10:49.679470Z",
+ "map_at": "2026-11-28T17:13:17.086706Z",
  "notified": [
   "RU:zoktay_16_",
   "IR:ay_han8136",
@@ -1460,7 +1369,23 @@
   "BT:zyroxfx0",
   "LK:zyroxfx0",
   "BD:zyroxfx0",
-  "IQ:sssentinelsss"
+  "IQ:sssentinelsss",
+  "IR:itz_amarboi",
+  "AR:itz_amarboi",
+  "IN:itz_amarboi",
+  "AF:is4du11ah",
+  "BR:itz_amarboi",
+  "HU:itz_amarboi",
+  "RO:itz_amarboi",
+  "DZ:the_austrian_painter_fr",
+  "GT:da_best_femboy_fr_",
+  "CL:itz_amarboi",
+  "NO:zyroxfx0",
+  "MX:zyroxfx0",
+  "NZ:zyroxfx0",
+  "ZW:itz_amarboi",
+  "ZM:itz_amarboi",
+  "RW:itz_amarboi"
  ],
  "blocked": [
   "anurag.kairi",
@@ -1505,7 +1430,15 @@
   "gage__f",
   "harry.melando",
   "lazartodorov_2012",
-  "zelisaw_zrodowski"
+  "zelisaw_zrodowski",
+  "asser_rites",
+  "avrage_ark_player",
+  "kotsakabgpro",
+  "lawatimaithamal",
+  "matej_vlcek2",
+  "nikail.b",
+  "wongyjay1995",
+  "zaki27_9"
  ],
  "mention_ok": [
   "ay_han8136",
@@ -1538,6 +1471,13 @@
   "nezoroki_pictures",
   "xeroquiz",
   "prussia_da_best_kingdom",
-  "sssentinelsss"
+  "sssentinelsss",
+  "da_best_femboy_fr_",
+  "is4du11ah",
+  "itz_amarboi",
+  "lalalincodalcaraz",
+  "leontherobloxfan_rblx",
+  "sombrerotequilaq",
+  "the_austrian_painter_fr"
  ]
 }
