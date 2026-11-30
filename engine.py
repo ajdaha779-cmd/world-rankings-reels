@@ -206,7 +206,7 @@ CTA_SEC = 2.5
 
 def _cta_card():
     f1, f2 = font(58), font(40, black=False)
-    t1, t2 = "FOLLOW", "for a new country battle every day"
+    t1, t2 = "FOLLOW", "new country stats every day"
     w = max(f1.getlength(t1), f2.getlength(t2)) + 110
     card = Image.new("RGBA", (int(w), 170), (0, 0, 0, 0))
     d = ImageDraw.Draw(card)
