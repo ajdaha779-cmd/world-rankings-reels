@@ -69,6 +69,9 @@ def run(c=None, history=None, save=True):
             h["stats_at"] = datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None).isoformat() + "Z"
         except Exception as e:
             print(f"статистика недоступна: {str(e)[:150]}")
+            if "does not exist" in str(e):  # 30.11: удалённый ролик (duel:AF-TR) больше не останавливает статистику остальных
+                h["gone"] = True
+                continue
             break
         rows.append(h)
     if not rows:
