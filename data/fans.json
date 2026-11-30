@@ -252,8 +252,7 @@
    "at": "2026-11-19",
    "fans": [
     "mujib_rahmat_ogli_",
-    "is4du11ah",
-    "_astro.shivam.png"
+    "is4du11ah"
    ],
    "cids": {
     "mujib_rahmat_ogli_": "17922274188455099",
@@ -310,10 +309,7 @@
    "by": "tabiki_pooyyrrrr",
    "at": "2026-11-20",
    "fans": [
-    "tabiki_pooyyrrrr",
-    "gzm_glr11",
-    "nilomih",
-    "manosp_13"
+    "tabiki_pooyyrrrr"
    ],
    "cids": {
     "tabiki_pooyyrrrr": "18072967049507711",
@@ -745,7 +741,8 @@
   "RW",
   "TV",
   "PH",
-  "IT"
+  "IT",
+  "TN"
  ],
  "fans_shown": [
   "AZ:sardvr",
@@ -820,9 +817,19 @@
   "NZ:zyroxfx0",
   "ZW:itz_amarboi",
   "ZM:itz_amarboi",
-  "RW:itz_amarboi"
+  "RW:itz_amarboi",
+  "RU:itz_amarboi",
+  "GB:itz_amarboi",
+  "KR:itz_amarboi",
+  "AT:itz_amarboi",
+  "AU:itz_amarboi",
+  "PT:itz_amarboi",
+  "NZ:itz_amarboi",
+  "PH:lalalincodalcaraz",
+  "IT:leontherobloxfan_rblx",
+  "TN:itz_amarboi"
  ],
- "map_at": "2026-11-28T17:13:17.086706Z",
+ "map_at": "2026-11-30T17:12:06.931600Z",
  "notified": [
   "RU:zoktay_16_",
   "IR:ay_han8136",
@@ -900,7 +907,17 @@
   "NZ:zyroxfx0",
   "ZW:itz_amarboi",
   "ZM:itz_amarboi",
-  "RW:itz_amarboi"
+  "RW:itz_amarboi",
+  "RU:itz_amarboi",
+  "GB:itz_amarboi",
+  "KR:itz_amarboi",
+  "AT:itz_amarboi",
+  "AU:itz_amarboi",
+  "PT:itz_amarboi",
+  "NZ:itz_amarboi",
+  "PH:lalalincodalcaraz",
+  "IT:leontherobloxfan_rblx",
+  "TN:itz_amarboi"
  ],
  "blocked": [
   "anurag.kairi",
@@ -953,7 +970,11 @@
   "matej_vlcek2",
   "nikail.b",
   "wongyjay1995",
-  "zaki27_9"
+  "zaki27_9",
+  "_astro.shivam.png",
+  "gzm_glr11",
+  "manosp_13",
+  "nilomih"
  ],
  "mention_ok": [
   "ay_han8136",
