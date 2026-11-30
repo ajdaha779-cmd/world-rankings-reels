@@ -429,7 +429,9 @@ def render(tid="rich", grp="world", out_path=None, seed=4, sample=False):
             + "\n".join(f"#{q['rank']} {q['name']} — {q['fmt']}" for q in top)
             + f"\n\nSource: World Bank Open Data ({topic['sub']}, latest available year).\n\n"
               "Which countdown should we do next? Comment below 👇\n#data #countries #top10 #worldbank #statistics")
+    g = next((q for q in scenes if q["kind"] == "guess"), scenes[0])
     return {"path": out_path, "title": title[:100], "description": desc, "dur": dur,
+            "thumb_t": (g["t0"] + g["t1"]) / 2,
             "tags": ["top 10", "countries", "data", "statistics", "world bank"] + topic["tags"].split()}
 
 

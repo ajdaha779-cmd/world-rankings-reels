@@ -1,0 +1,61 @@
+name: YouTube long
+
+# 30.11: длинные видео 16:9 (обратный отсчёт Топ-10 по карте, 4–5 мин). Пока — ручной запуск; раз в неделю — после проверки.
+on:
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: "Тема (rich, danger, pop, life …)"
+        default: "rich"
+      group:
+        description: "Регион (world, europe, asia …)"
+        default: "world"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: youtube
+  cancel-in-progress: false
+
+jobs:
+  long:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      REELS_PLATFORM: youtube-long
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - uses: actions/cache@v4
+        with:
+          path: data/tts
+          key: kokoro-v1.0-int8
+      - name: Установить зависимости
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -r requirements.txt
+      - name: Сделать и загрузить
+        run: python tools/publish_long.py ${{ inputs.topic }} ${{ inputs.group }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: youtube-long-${{ github.run_number }}
+          path: preview/
+          retention-days: 14
+      - name: Запомнить
+        run: |
+          git config user.name "reels-bot"
+          git config user.email "reels-bot@users.noreply.github.com"
+          git add data/youtube_long.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "YouTube: длинное видео"
+          for i in 1 2 3 4 5; do git push && exit 0; sleep $((i * 20)); git pull --rebase -q || true; done
