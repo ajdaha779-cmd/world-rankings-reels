@@ -294,7 +294,7 @@ def render(tid="rich", grp="world", out_path=None, seed=4, sample=False):
         if f and kind in ("fly", "stat", "trend", "fact") and (kind != "fly" or lt > 2.0):
             x, y, span = where_xy(f["iso"])
             px, py = (x - box[0]) * LW / (box[2] - box[0]), (y - box[1]) * LH / (box[3] - box[1])
-            if f["iso"] not in wm.shapes():
+            if f["iso"] not in wm.shapes() or span < 40 * MK:  # крошечная страна (Люксембург) — ещё и метка
                 r = 26 + 6 * math.sin(tt * 6)
                 d.ellipse((px - r, py - r, px + r, py + r), outline=ACC, width=6)
                 d.ellipse((px - 9, py - 9, px + 9, py + 9), fill=ACC)
