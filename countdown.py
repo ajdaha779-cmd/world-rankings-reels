@@ -53,14 +53,52 @@ def _times(a, b):
     return f"{r:.0f}" if r >= 3 else f"{r:.1f}"
 
 
+MK = 2  # карта в двойном разрешении: при приближении контуры остаются чёткими
+
+
+def hi_map(lit):
+    from PIL import ImageFilter as _IF
+    W2, H2 = wm.MW * MK, wm.MH * MK
+    im = Image.new("RGB", (W2, H2), wm.OCEAN)
+    d = ImageDraw.Draw(im)
+    for gy in range(0, H2, 54 * MK):
+        for gx in range(0, W2, 54 * MK):
+            d.ellipse((gx - 2, gy - 2, gx + 2, gy + 2), fill=(28, 34, 60))
+    geo = wm.shapes()
+    for iso, g in geo.items():
+        for pl in g["polys"]:
+            d.polygon([(x * MK, y * MK) for x, y in pl], fill=wm.LAND)
+            d.line([(x * MK, y * MK) for x, y in pl + [pl[0]]], fill=wm.BORDER, width=2)
+    for iso in lit:
+        g = geo.get(iso)
+        if not g:
+            continue
+        x0, y0, x1, y1 = (int(v * MK) for v in g["bbox"])
+        w, h = max(1, x1 - x0 + 2), max(1, y1 - y0 + 2)
+        mask = Image.new("L", (w, h), 0)
+        md = ImageDraw.Draw(mask)
+        for pl in g["polys"]:
+            md.polygon([(x * MK - x0, y * MK - y0) for x, y in pl], fill=255)
+        mx0, my0, mx1, my1 = (int(v * MK) for v in g["main"])
+        fl = wm._flag_fill(iso, max(1, mx1 - mx0 + 2), max(1, my1 - my0 + 2))
+        fill = Image.new("RGB", (w, h), fl.resize((1, 1), Image.BOX).getpixel((0, 0)))
+        fill.paste(fl, (mx0 - x0, my0 - y0))
+        glow = mask.filter(_IF.GaussianBlur(18))
+        im.paste(Image.new("RGB", (w, h), (255, 230, 150)), (x0, y0), glow.point(lambda q: int(q * 0.5)))
+        im.paste(fill, (x0, y0), mask)
+        for pl in g["polys"]:
+            d.line([(x * MK, y * MK) for x, y in pl + [pl[0]]], fill=(255, 255, 255), width=4)
+    return im
+
+
 def where_xy(iso):
     g = wm.shapes().get(iso)
     if g:
         x0, y0, x1, y1 = g["main"]
-        return (x0 + x1) / 2, (y0 + y1) / 2, max(x1 - x0, (y1 - y0) * 1.6)
+        return (x0 + x1) / 2 * MK, (y0 + y1) / 2 * MK, max(x1 - x0, (y1 - y0) * 1.6) * MK
     lon, lat = PINS.get(iso, (0, 20))
     x, y = wm._xy(lon, lat)
-    return x, y, 0
+    return x * MK, y * MK, 0
 
 
 def build_facts(topic, grp, n=10):
@@ -160,13 +198,12 @@ def render(tid="rich", grp="world", out_path=None, seed=4, sample=False):
     print(f"{nm}: {len(facts)} стран, {dur / 60:.1f} мин, сцен {len(scenes)}", flush=True)
 
     # ---------- картинка ----------
-    base_map = wm._map(set())
     lit_maps = {}
     out_path = out_path or os.path.join(OUT, f"countdown_{tid}_{grp}.mp4")
     v = LongVideo(f"cd_{tid}_{grp}", dur, out_path)
     revealed = []
     f_rank_big = font(330)
-    world_c = (wm.MW / 2, wm.MH / 2 + 60, 1.0)
+    world_c = (wm.MW * MK / 2, wm.MH * MK / 2 + 60 * MK, 0.75 / MK)
 
     def cam(cx, cy, s):
         vw, vh = LW / s, LH / s
@@ -177,36 +214,39 @@ def render(tid="rich", grp="world", out_path=None, seed=4, sample=False):
         box = cam(cx, cy, s)
         bg = Image.new("RGB", (box[2] - box[0], box[3] - box[1]), wm.OCEAN)
         sx0, sy0 = max(box[0], 0), max(box[1], 0)
-        sx1, sy1 = min(box[2], wm.MW), min(box[3], wm.MH)
+        sx1, sy1 = min(box[2], wm.MW * MK), min(box[3], wm.MH * MK)
         if sx1 > sx0 and sy1 > sy0:
             bg.paste(m.crop((sx0, sy0, sx1, sy1)), (sx0 - box[0], sy0 - box[1]))
         return bg.resize((LW, LH), Image.BILINEAR), box
 
     def target(f):
         x, y, span = where_xy(f["iso"])
-        s = clamp(LW * 0.35 / max(span, 60), 0.9, 5.0) if span else 4.0
-        return x + (LW * 0.18) / s, y, s  # страна левее центра — справа место для карточек
+        s = clamp(LW * 0.3 / max(span, 60), 0.45, 1.6) if span else 1.1
+        return x + (LW * 0.17) / s, y, s  # страна левее центра — справа место для карточек
 
     def board(im, d, upto_rank):
         """Табло слева: открытые места."""
-        x, y0 = 40, 150
-        d.rounded_rectangle((x, y0 - 20, x + 400, y0 + 10 * 76), 22, fill=(12, 14, 26))
+        x, y0 = 40, 110
+        d.rounded_rectangle((x, y0 - 20, x + 440, y0 + 10 * 84), 22, fill=(12, 14, 26))
         for r in range(10, 0, -1):
-            y = y0 + (10 - r) * 76 + 10
+            y = y0 + (10 - r) * 84 + 10
             f = next((q for q in revealed if q["rank"] == r), None)
-            text(d, (x + 30, y + 27), f"#{r}", font(30), fill=ACC if f else (90, 95, 120), anchor="lm")
+            cur = f is not None and f is (revealed[-1] if revealed else None)
+            if cur:
+                d.rounded_rectangle((x + 10, y - 6, x + 430, y + 62), 16, fill=(40, 36, 20), outline=ACC, width=3)
+            text(d, (x + 30, y + 28), f"#{r}", font(36), fill=ACC if f else (90, 95, 120), anchor="lm")
             if f:
-                fl = flag(f["iso"].lower(), 34)
-                im.paste(fl, (x + 95, y + 27 - fl.height // 2), fl)
-                text(d, (x + 105 + fl.width, y + 27), f["name"], _fit_w(f["name"], 240, 28), anchor="lm")
+                fl = flag(f["iso"].lower(), 40)
+                im.paste(fl, (x + 105, y + 28 - fl.height // 2), fl)
+                text(d, (x + 117 + fl.width, y + 28), f["name"], _fit_w(f["name"], 250, 34), anchor="lm")
             else:
-                text(d, (x + 95, y + 27), "?", font(30), fill=(70, 74, 100), anchor="lm")
+                text(d, (x + 105, y + 28), "?", font(36), fill=(70, 74, 100), anchor="lm")
 
     def lit(isos):
         key = tuple(sorted(isos))
         if key not in lit_maps:
             lit_maps.clear()
-            lit_maps[key] = wm._map(set(i for i in isos if i in wm.shapes()))
+            lit_maps[key] = hi_map(set(i for i in isos if i in wm.shapes()))
         return lit_maps[key]
 
     def card(im, box, fill=(14, 16, 28)):
@@ -232,9 +272,9 @@ def render(tid="rich", grp="world", out_path=None, seed=4, sample=False):
         m = lit(lit_now)
         # камера
         if kind == "intro":
-            cx, cy, s = world_c[0] + 300 * math.sin(lt * 0.15), world_c[1], 0.75 + 0.05 * lt / 6
+            cx, cy, s = world_c[0] + 300 * MK * math.sin(lt * 0.15), world_c[1], world_c[2] * (1 + 0.05 * lt / 6)
         elif kind == "final" or kind == "guess":
-            cx, cy, s = world_c[0], world_c[1], 0.72
+            cx, cy, s = world_c[0], world_c[1], world_c[2] * 0.96
         elif kind == "slam":
             src = target(f) if False else (target(revealed[-1]) if revealed else world_c)
             cx, cy, s = src
@@ -285,10 +325,10 @@ def render(tid="rich", grp="world", out_path=None, seed=4, sample=False):
                 bars = [(f["name"], f["val"], _color_of(f["iso"])), ("World average", f["wld"], (120, 125, 150))]
                 top = max(b[1] for b in bars)
                 for j, (nmb, val, col) in enumerate(bars):
-                    by = cy0 + 300 + j * 80
-                    bw = int(560 * clamp((lt - 0.6 - j * 0.3) / 0.8) * val / top)
-                    d.rounded_rectangle((cx0 + 40, by, cx0 + 40 + max(8, bw), by + 46), 12, fill=col)
-                    text(d, (cx0 + 50 + max(8, bw), by + 23), f"  {nmb} · {FMT[topic['fmt']](val)}", font(24), anchor="lm")
+                    by = cy0 + 290 + j * 100
+                    bw = int((cx1 - cx0 - 80) * clamp((lt - 0.6 - j * 0.3) / 0.8) * val / top)
+                    text(d, (cx0 + 40, by), f"{nmb} · {FMT[topic['fmt']](val)}", font(26), fill=(220, 224, 240), anchor="lm")
+                    d.rounded_rectangle((cx0 + 40, by + 22, cx0 + 40 + max(8, bw), by + 62), 12, fill=col)
                 if lt > 1.8:
                     text(d, (cx1 - 40, cy0 + 50), f"×{_times(f['val'], f['wld'])} world", font(34), fill=ACC, anchor="rm")
         elif kind == "trend" and len(f["trend"]) >= 2:
