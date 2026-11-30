@@ -68,6 +68,12 @@ def plan_events(years, series):
                         ev.append((y, 2, f"{COUNTRIES[c]} → #{r + 1}", c,
                                    f"{y}: {COUNTRIES[c]} climbs to number {r + 1}."))
                         break
+            for r in range(3, 10):  # обгоны внутри топ-10 — для ленты (голос — только крупные)
+                c = ranked[r]
+                if c in prev[:10] and prev.index(c) > r and not any(e[0] == y and e[3] == c for e in ev):
+                    o = next((x for x in prev[:prev.index(c)] if x in ranked and ranked.index(x) > r), prev[r])
+                    ev.append((y, 0, f"{COUNTRIES[c]} passes {COUNTRIES[o]}", c, ""))
+                    break
             new = [c for c in ranked[:10] if c not in prev[:10]]
             for c in new[:1]:
                 ev.append((y, 1, f"{COUNTRIES[c]} enters the top 10", c, f"{COUNTRIES[c]} enters the top ten."))
@@ -121,6 +127,8 @@ def render(tid="pop", grp="world", out_path=None, seed=7, accent=(255, 196, 46))
     busy = t0 + 4
     chosen = []
     for t, prio, cap, c, line in ev_t:
+        if prio == 0:
+            continue
         if prio == 3 or all(abs(t - u) > 7 for u, *_ in chosen):
             chosen.append((t, prio, cap, c, line))
     chosen = [e for e in chosen if e[1] >= 2 or len([x for x in chosen if abs(x[0] - e[0]) < 7]) == 1]
@@ -150,7 +158,7 @@ def render(tid="pop", grp="world", out_path=None, seed=7, accent=(255, 196, 46))
     f_year, f_feed, f_feed_y = font(210), font(28), font(24, False)
     x0, top_y, slot = 70, 190, 66
     bar_h = 54
-    max_bw = 1180 - x0 - 190
+    max_bw = 1230 - x0 - 230
     feed_x = 1250
     pos, feed = {}, []
     leader_changes, top3_changes, decades = [], [], []
@@ -208,7 +216,7 @@ def render(tid="pop", grp="world", out_path=None, seed=7, accent=(255, 196, 46))
             yy = int(290 + k * 98 - (1 - a) * 40)
             if yy > 940:
                 break
-            col = accent if prio == 3 else (235, 238, 250) if prio == 2 else (170, 175, 200)
+            col = accent if prio == 3 else (235, 238, 250) if prio >= 1 else (170, 175, 200)
             fl = flag(c.lower(), 40)
             im.paste(fl, (feed_x + 30, yy), fl)
             text(d, (feed_x + 30 + fl.width + 16, yy + 2), str(int(y0 + (te - t0) / per_year)), f_feed_y,
@@ -227,7 +235,7 @@ def render(tid="pop", grp="world", out_path=None, seed=7, accent=(255, 196, 46))
             d2 = ImageDraw.Draw(ov)
             if a > 0.05:
                 k = ease_back(t / 0.6)
-                text(d2, (LW // 2, int(400 - (1 - k) * 80)), title.split(",")[0].upper(), font(76),
+                text(d2, (LW // 2, int(400 - (1 - k) * 80)), title.split(",")[0].upper(), _fit_w(title.split(",")[0].upper(), LW - 200, 76),
                      fill=mix_color((8, 9, 18), (255, 255, 255), a))
                 text(d2, (LW // 2, 520), f"{y0} → {y1}", font(110), fill=mix_color((8, 9, 18), accent, a))
                 text(d2, (LW // 2, 640), "Watch who rises — and who falls", font(40, False),
@@ -273,7 +281,8 @@ def render(tid="pop", grp="world", out_path=None, seed=7, accent=(255, 196, 46))
             f"Key moments:\n" + "\n".join(f"• {int(y0 + (t - t0) / per_year)} — {cap}" for t, p, cap, c, _ in chosen[:15])
             + f"\n\nSource: World Bank Open Data ({topic['sub']}).\n\nWhich countries should we race next? Comment below 👇\n"
             + " ".join("#" + x for x in tags[:8]))
-    return {"path": out_path, "title": f"{title} | {int(dur // 60)} min data race"[:100], "description": desc,
+    name = title.split(",")[0].title().replace(" In The ", " in the ").replace(" Of ", " of ")
+    return {"path": out_path, "title": f"{name} {y0}–{y1} | Data Race 📊"[:100], "description": desc,
             "tags": tags, "dur": dur}
 
 
