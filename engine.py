@@ -199,6 +199,23 @@ YT_SAFE = ["-vf", "split[a][b];[a]scale=270:480,boxblur=8,scale=1080:1920,eq=bri
     if os.environ.get("REELS_PLATFORM") == "youtube" else []
 
 
+# 30.11: на YouTube 42 тыс. просмотров → 18 подписок: в последние 2,5 с — плашка «Follow…» (только YouTube)
+YT_CTA = os.environ.get("REELS_PLATFORM") == "youtube"
+CTA_SEC = 2.5
+
+
+def _cta_card():
+    f1, f2 = font(58), font(40, black=False)
+    t1, t2 = "FOLLOW", "for a new country battle every day"
+    w = max(f1.getlength(t1), f2.getlength(t2)) + 110
+    card = Image.new("RGBA", (int(w), 170), (0, 0, 0, 0))
+    d = ImageDraw.Draw(card)
+    d.rounded_rectangle((0, 0, card.width - 1, card.height - 1), radius=40, fill=(255, 0, 51, 240))
+    d.text((card.width / 2, 52), t1, font=f1, fill="white", anchor="mm")
+    d.text((card.width / 2, 120), t2, font=f2, fill="white", anchor="mm")
+    return card
+
+
 class Video:
     def __init__(self, name, duration, out_path=None):
         self.name, self.duration = name, duration
@@ -215,6 +232,17 @@ class Video:
         self.events.append((t, kind, vol, kw))
 
     def write(self, img):
+        if YT_CTA:
+            self._i = getattr(self, "_i", 0) + 1
+            left = self.n - self._i
+            if left < CTA_SEC * FPS:
+                if not hasattr(self, "_card"):
+                    self._card = _cta_card()
+                k = min(1.0, (CTA_SEC * FPS - left) / (0.3 * FPS))  # въезд снизу за 0,3 с
+                k = 1 - (1 - k) ** 3
+                img = (Image.fromarray(img) if isinstance(img, np.ndarray) else img).convert("RGB")
+                c = self._card
+                img.paste(c, ((W - c.width) // 2, int(H - 300 - c.height + (1 - k) * 420)), c)
         self.p.stdin.write(img.tobytes())
 
     def finish(self, music=None, music_vol=0.22, audio=None):
