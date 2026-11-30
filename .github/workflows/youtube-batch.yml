@@ -40,6 +40,8 @@ jobs:
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main  # 30.11: запуск из очереди берёт свежую версию, а не ту, что была при постановке (дубль AF-TR 28.11)
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"

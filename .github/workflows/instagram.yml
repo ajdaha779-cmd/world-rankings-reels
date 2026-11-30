@@ -31,6 +31,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main  # 30.11: запуск из очереди берёт свежую версию, а не ту, что была при постановке (дубль AF-TR 28.11)
 
       - uses: actions/setup-python@v5
         with:
