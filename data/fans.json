@@ -1,9 +1,22 @@
 {
  "season": "2026-W49",
- "points": {},
- "fans": {},
- "counted": [],
- "recent": [],
+ "points": {
+  "EG": 1
+ },
+ "fans": {
+  "EG": {
+   "omarico67saad8": 1
+  }
+ },
+ "counted": [
+  "18158550769523221:omarico67saad8:EG"
+ ],
+ "recent": [
+  [
+   "omarico67saad8",
+   "EG"
+  ]
+ ],
  "past": [
   {
    "season": "2026-W46",
@@ -680,6 +693,16 @@
    ],
    "cids": {
     "itz_amarboi": "18084179744735780"
+   }
+  },
+  "EG": {
+   "by": "omarico67saad8",
+   "at": "2026-12-01",
+   "fans": [
+    "omarico67saad8"
+   ],
+   "cids": {
+    "omarico67saad8": "18143920681727286"
    }
   }
  },
