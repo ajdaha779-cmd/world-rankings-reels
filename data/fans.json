@@ -260,8 +260,7 @@
    "at": "2026-11-18",
    "fans": [
     "zyroxfx0",
-    "itz_amarboi",
-    "tkhjvhn"
+    "itz_amarboi"
    ],
    "cids": {
     "zyroxfx0": "18134473648809705",
@@ -344,8 +343,7 @@
    "by": "tabiki_pooyyrrrr",
    "at": "2026-11-20",
    "fans": [
-    "tabiki_pooyyrrrr",
-    "gizoss_3006"
+    "tabiki_pooyyrrrr"
    ],
    "cids": {
     "tabiki_pooyyrrrr": "18072967049507711",
@@ -789,7 +787,8 @@
   "TV",
   "PH",
   "IT",
-  "TN"
+  "TN",
+  "EG"
  ],
  "fans_shown": [
   "AZ:sardvr",
@@ -874,9 +873,11 @@
   "NZ:itz_amarboi",
   "PH:lalalincodalcaraz",
   "IT:leontherobloxfan_rblx",
-  "TN:itz_amarboi"
+  "TN:itz_amarboi",
+  "RU:mehemmed.4226",
+  "EG:omarico67saad8"
  ],
- "map_at": "2026-11-30T17:12:06.931600Z",
+ "map_at": "2026-12-02T17:13:13.554988Z",
  "notified": [
   "RU:zoktay_16_",
   "IR:ay_han8136",
@@ -964,7 +965,9 @@
   "NZ:itz_amarboi",
   "PH:lalalincodalcaraz",
   "IT:leontherobloxfan_rblx",
-  "TN:itz_amarboi"
+  "TN:itz_amarboi",
+  "RU:mehemmed.4226",
+  "EG:omarico67saad8"
  ],
  "blocked": [
   "anurag.kairi",
@@ -1021,7 +1024,9 @@
   "_astro.shivam.png",
   "gzm_glr11",
   "manosp_13",
-  "nilomih"
+  "nilomih",
+  "gizoss_3006",
+  "tkhjvhn"
  ],
  "mention_ok": [
   "ay_han8136",
@@ -1061,6 +1066,8 @@
   "lalalincodalcaraz",
   "leontherobloxfan_rblx",
   "sombrerotequilaq",
-  "the_austrian_painter_fr"
+  "the_austrian_painter_fr",
+  "mehemmed.4226",
+  "omarico67saad8"
  ]
 }
