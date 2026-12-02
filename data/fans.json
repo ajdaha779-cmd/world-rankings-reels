@@ -3,7 +3,8 @@
  "points": {
   "EG": 1,
   "RU": 1,
-  "IN": 1
+  "IN": 1,
+  "FR": 1
  },
  "fans": {
   "EG": {
@@ -14,12 +15,16 @@
   },
   "IN": {
    "tkhjvhn": 1
+  },
+  "FR": {
+   "bekahjansenvanrensburg": 1
   }
  },
  "counted": [
   "18158550769523221:omarico67saad8:EG",
   "18125286257284047:mehemmed.4226:RU",
-  "18111551585346635:tkhjvhn:IN"
+  "18111551585346635:tkhjvhn:IN",
+  "18130375418476033:bekahjansenvanrensburg:FR"
  ],
  "recent": [
   [
@@ -33,6 +38,10 @@
   [
    "tkhjvhn",
    "IN"
+  ],
+  [
+   "bekahjansenvanrensburg",
+   "FR"
   ]
  ],
  "past": [
@@ -108,10 +117,12 @@
    "by": "saro0onh18",
    "at": "2026-11-11",
    "fans": [
-    "saro0onh18"
+    "saro0onh18",
+    "bekahjansenvanrensburg"
    ],
    "cids": {
-    "saro0onh18": "18176088733397388"
+    "saro0onh18": "18176088733397388",
+    "bekahjansenvanrensburg": "18655837798037741"
    }
   },
   "GB": {
