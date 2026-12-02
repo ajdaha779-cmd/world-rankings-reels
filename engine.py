@@ -200,7 +200,7 @@ YT_SAFE = ["-vf", "split[a][b];[a]scale=270:480,boxblur=8,scale=1080:1920,eq=bri
 
 
 # 30.11: на YouTube 42 тыс. просмотров → 18 подписок: в последние 2,5 с — плашка «Follow…» (только YouTube)
-YT_CTA = os.environ.get("REELS_PLATFORM") == "youtube"
+YT_CTA = False  # 03.12: за 3 дня 0 новых подписчиков (18→18), а концовка мешает пересмотру по кругу — выкл
 CTA_SEC = 2.5
 
 

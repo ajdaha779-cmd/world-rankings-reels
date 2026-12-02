@@ -47,7 +47,10 @@ def test_item(used, rng):
 
 IG_ONLY_OFF = [False]  # когда темы-хиты кончились — разрешаем остальные (второй проход)  # 20.11: на YouTube h2h с ними — 721–1 214 просмотров
 # 11.11: на YouTube гонки про богатство в топе (461), в Instagram богатство пролистывают (77%)
-RACE_WEIGHT = {"danger": 2.5 if YOUTUBE else 5, "pop": 3, "economy": 3, "army": 3, "rich": 2.5 if YOUTUBE else 1, "life": 1.5, "online": 1.5, "old": 1, "co2": 1}
+# 03.12: на YouTube с 27.11 спад — опасность/армия/загрязнение 10–440 просм., а население/интернет/жизнь стабильно ~1 000
+RACE_WEIGHT = {"danger": 0.6 if YOUTUBE else 5, "pop": 3, "economy": 3, "army": 0.6 if YOUTUBE else 3,
+               "rich": 2.5 if YOUTUBE else 1, "life": 2.5 if YOUTUBE else 1.5, "online": 3 if YOUTUBE else 1.5, "old": 1,
+               "co2": 0.4 if YOUTUBE else 1}
 GROUP_WEIGHT = {"world": 3, "europe": 2, "asia": 2, "americas": 1.5, "exussr": 1.5, "africa": 1}
 # рейтинги: темы про людей и крупные группы держат лучше (07.11: «most people in Asia» 51%, G20 52% пролистываний;
 # EU/ex-USSR и безработица в Европе — 66–77%)
@@ -56,7 +59,8 @@ RANK_WEIGHT = {"pop": 3, "boom": 2.5, "shrink": 2, "economy": 2, "rich": 2 if YO
                # 20.11: most dangerous in Asia — 1 700 просм., 19 лайков, 12 комм. (2-й результат канала)
                # 17.11: safest world 563/16 комм. — лучший за сутки; army G20 130, G20 в среднем 214 против Азии 553
                # острые темы (11.11) — повод найти свою страну и поспорить
-               "danger": 4.5, "safe": 3.5, "army": 1.5, "soldiers": 2.5, "fat": 2.5, "unequal": 2, "shortlife": 2}
+               "danger": 0.8 if YOUTUBE else 4.5, "safe": 1.5 if YOUTUBE else 3.5, "army": 0.5 if YOUTUBE else 1.5,  # 03.12: YouTube danger 75–308
+               "soldiers": 2.5, "fat": 2.5, "unequal": 2, "shortlife": 2}
 RANK_GROUP_WEIGHT = {"world": 3, "g20": 2, "asia": 3, "europe": 1.5, "americas": 1.5, "mideast": 1, "africa": 1,
                      "exussr": 0.7, "eu": 0.7}
 BASE_TAGS = "#shorts #countries #geography #comparison #data"
@@ -130,15 +134,26 @@ def _ranking_items(used, rng, avoid):
                    render(rows, t, gname, accent, out, seed=seed, fact=fact, teaser=_teaser(fact)))
 
 
+def _then(first, later):
+    """Сначала first, потом всё, что успели отложить в later по ходу."""
+    yield from first
+    i = 0
+    while i < len(later):
+        yield later[i]
+        i += 1
+
+
 def _h2h_items(used, rng, pairs=None):
     """«X vs Y, годы» — две страны по годам с самым острым сравнением (16.11; на YouTube такие — лучшие)."""
     import h2h
+    pairs_given = pairs is not None
     pairs = list(pairs or h2h.PAIRS)
     rng.shuffle(pairs)
+    later = []
     hot = BIG if YOUTUBE else _hot_countries()  # 20.11: на YouTube — пары с большими странами
     # 16.11: пары, уже бывшие дуэлью, — в конец (пользователь заметил «USA vs China уже есть»)
     pairs.sort(key=lambda p: (f"duel:{'-'.join(sorted(p))}" in used, -((p[0] in hot) + (p[1] in hot))))
-    for a, b in pairs:
+    for a, b in _then(pairs, later):
         key = f"h2h:{'-'.join(sorted((a, b)))}"
         if key in used:
             continue
@@ -150,6 +165,10 @@ def _h2h_items(used, rng, pairs=None):
         years, va, vb, flips = s
         if flips and flips[-1] - years[0] < 10:  # 20.11: «more populous until 1963» — обгон в самом начале, скучно
             used.add(key)
+            continue
+        if YOUTUBE and len(flips) != 1 and not pairs_given and (a, b) not in later:
+            # 03.12: «X was bigger than Y until 2005 😳» — 930–1 140 просм.; «lead changed 2 times» — 24–190. Такие — в конец
+            later.append((a, b))
             continue
         if rng.random() < 0.5:  # кто слева — случайно
             a, b, va, vb = b, a, vb, va
@@ -167,7 +186,7 @@ def _h2h_items(used, rng, pairs=None):
 
 def _race_items(used, rng, avoid):
     # 20.11: в Instagram h2h слабые (154–160 просм., 4 шт.) — 25%; на YouTube оставляем 60%
-    if "h2h" not in avoid and rng.random() < (0.6 if YOUTUBE else 0):  # 23.11: в Instagram h2h 0 из 3 ≥500 — выкл  # 16.11: «X vs Y по годам»
+    if "h2h" not in avoid and rng.random() < (0.75 if YOUTUBE else 0):  # 23.11: в Instagram h2h 0 из 3 ≥500 — выкл  # 16.11: «X vs Y по годам»
         yield from _h2h_items(used, rng)
     from race import render_race
     # сильные темы и крупные регионы выпадают чаще (взвешенная случайная сортировка)
