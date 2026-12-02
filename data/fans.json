@@ -1,20 +1,29 @@
 {
  "season": "2026-W49",
  "points": {
-  "EG": 1
+  "EG": 1,
+  "RU": 1
  },
  "fans": {
   "EG": {
    "omarico67saad8": 1
+  },
+  "RU": {
+   "mehemmed.4226": 1
   }
  },
  "counted": [
-  "18158550769523221:omarico67saad8:EG"
+  "18158550769523221:omarico67saad8:EG",
+  "18125286257284047:mehemmed.4226:RU"
  ],
  "recent": [
   [
    "omarico67saad8",
    "EG"
+  ],
+  [
+   "mehemmed.4226",
+   "RU"
   ]
  ],
  "past": [
@@ -61,13 +70,15 @@
    "at": "2026-11-10",
    "fans": [
     "sardvr",
-    "itz_amarboi"
+    "itz_amarboi",
+    "mehemmed.4226"
    ],
    "cids": {
     "zoktay_16_": "18138488986635017",
     "sardvr": "17880164829632521",
     "fritoblob": "18111403409218256",
-    "itz_amarboi": "17969482433981162"
+    "itz_amarboi": "17969482433981162",
+    "mehemmed.4226": "18124764613965900"
    }
   },
   "IR": {
