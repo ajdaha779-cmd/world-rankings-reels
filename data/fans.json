@@ -2,7 +2,8 @@
  "season": "2026-W49",
  "points": {
   "EG": 1,
-  "RU": 1
+  "RU": 1,
+  "IN": 1
  },
  "fans": {
   "EG": {
@@ -10,11 +11,15 @@
   },
   "RU": {
    "mehemmed.4226": 1
+  },
+  "IN": {
+   "tkhjvhn": 1
   }
  },
  "counted": [
   "18158550769523221:omarico67saad8:EG",
-  "18125286257284047:mehemmed.4226:RU"
+  "18125286257284047:mehemmed.4226:RU",
+  "18111551585346635:tkhjvhn:IN"
  ],
  "recent": [
   [
@@ -24,6 +29,10 @@
   [
    "mehemmed.4226",
    "RU"
+  ],
+  [
+   "tkhjvhn",
+   "IN"
   ]
  ],
  "past": [
@@ -251,12 +260,14 @@
    "at": "2026-11-18",
    "fans": [
     "zyroxfx0",
-    "itz_amarboi"
+    "itz_amarboi",
+    "tkhjvhn"
    ],
    "cids": {
     "zyroxfx0": "18134473648809705",
     "jsh_7.12": "17922168459537090",
-    "itz_amarboi": "18053063975817197"
+    "itz_amarboi": "18053063975817197",
+    "tkhjvhn": "18086142791417717"
    }
   },
   "PK": {
