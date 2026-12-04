@@ -5,7 +5,9 @@
   "RU": 1,
   "IN": 1,
   "FR": 1,
-  "MA": 1
+  "MA": 1,
+  "DE": 1,
+  "DZ": 1
  },
  "fans": {
   "EG": {
@@ -22,6 +24,12 @@
   },
   "MA": {
    "hiba_malika_belahcich": 1
+  },
+  "DE": {
+   "felitheskyelight": 1
+  },
+  "DZ": {
+   "the_austrian_painter_fr": 1
   }
  },
  "counted": [
@@ -29,7 +37,9 @@
   "18125286257284047:mehemmed.4226:RU",
   "18111551585346635:tkhjvhn:IN",
   "18130375418476033:bekahjansenvanrensburg:FR",
-  "18157014202550122:hiba_malika_belahcich:MA"
+  "18157014202550122:hiba_malika_belahcich:MA",
+  "17945687436389159:felitheskyelight:DE",
+  "17945687436389159:the_austrian_painter_fr:DZ"
  ],
  "recent": [
   [
@@ -51,6 +61,14 @@
   [
    "hiba_malika_belahcich",
    "MA"
+  ],
+  [
+   "felitheskyelight",
+   "DE"
+  ],
+  [
+   "the_austrian_painter_fr",
+   "DZ"
   ]
  ],
  "past": [
@@ -744,6 +762,16 @@
    ],
    "cids": {
     "omarico67saad8": "18143920681727286"
+   }
+  },
+  "DE": {
+   "by": "felitheskyelight",
+   "at": "2026-12-04",
+   "fans": [
+    "felitheskyelight"
+   ],
+   "cids": {
+    "felitheskyelight": "17981843025162292"
    }
   }
  },
