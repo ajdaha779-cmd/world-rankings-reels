@@ -126,8 +126,7 @@
    "by": "saro0onh18",
    "at": "2026-11-11",
    "fans": [
-    "saro0onh18",
-    "bekahjansenvanrensburg"
+    "saro0onh18"
    ],
    "cids": {
     "saro0onh18": "18176088733397388",
@@ -746,26 +745,6 @@
    "cids": {
     "omarico67saad8": "18143920681727286"
    }
-  },
-  "MD": {
-   "by": "zelisaw_zrodowski_keys",
-   "at": "2026-11-26",
-   "fans": [
-    "zelisaw_zrodowski_keys"
-   ],
-   "cids": {
-    "zelisaw_zrodowski_keys": "18122449115073815"
-   }
-  },
-  "MA": {
-   "by": "hiba_malika_belahcich",
-   "at": "2026-12-04",
-   "fans": [
-    "hiba_malika_belahcich"
-   ],
-   "cids": {
-    "hiba_malika_belahcich": "18014867049001991"
-   }
   }
  },
  "lit_shown": [
@@ -917,7 +896,7 @@
   "RU:mehemmed.4226",
   "EG:omarico67saad8"
  ],
- "map_at": "2026-12-02T17:13:13.554988Z",
+ "map_at": "2026-12-04T17:08:32.334400Z",
  "notified": [
   "RU:zoktay_16_",
   "IR:ay_han8136",
@@ -1066,7 +1045,10 @@
   "manosp_13",
   "nilomih",
   "gizoss_3006",
-  "tkhjvhn"
+  "tkhjvhn",
+  "bekahjansenvanrensburg",
+  "hiba_malika_belahcich",
+  "zelisaw_zrodowski_keys"
  ],
  "mention_ok": [
   "ay_han8136",
