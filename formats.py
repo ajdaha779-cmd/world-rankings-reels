@@ -51,7 +51,7 @@ IG_ONLY_OFF = [False]  # когда темы-хиты кончились — р�
 RACE_WEIGHT = {"danger": 0.6 if YOUTUBE else 5, "pop": 3, "economy": 3, "army": 0.6 if YOUTUBE else 3,
                "rich": 2.5 if YOUTUBE else 1, "life": 2.5 if YOUTUBE else 1.5, "online": 3 if YOUTUBE else 1.5, "old": 1,
                "co2": 0.4 if YOUTUBE else 1}
-GROUP_WEIGHT = {"world": 3, "europe": 2, "asia": 2, "americas": 1.5, "exussr": 1.5, "africa": 1}
+GROUP_WEIGHT = {"world": 3, "europe": 2, "asia": 2, "americas": 1.5, "exussr": 1.5, "africa": 0.4 if YOUTUBE else 1}  # 04.12: YouTube Африка 7–260
 # рейтинги: темы про людей и крупные группы держат лучше (07.11: «most people in Asia» 51%, G20 52% пролистываний;
 # EU/ex-USSR и безработица в Европе — 66–77%)
 RANK_WEIGHT = {"pop": 3, "boom": 2.5, "shrink": 2, "economy": 2, "rich": 2 if YOUTUBE else 0.7, "life": 2,
