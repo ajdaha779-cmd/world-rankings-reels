@@ -4,7 +4,8 @@
   "EG": 1,
   "RU": 1,
   "IN": 1,
-  "FR": 1
+  "FR": 1,
+  "MA": 1
  },
  "fans": {
   "EG": {
@@ -18,13 +19,17 @@
   },
   "FR": {
    "bekahjansenvanrensburg": 1
+  },
+  "MA": {
+   "hiba_malika_belahcich": 1
   }
  },
  "counted": [
   "18158550769523221:omarico67saad8:EG",
   "18125286257284047:mehemmed.4226:RU",
   "18111551585346635:tkhjvhn:IN",
-  "18130375418476033:bekahjansenvanrensburg:FR"
+  "18130375418476033:bekahjansenvanrensburg:FR",
+  "18157014202550122:hiba_malika_belahcich:MA"
  ],
  "recent": [
   [
@@ -42,6 +47,10 @@
   [
    "bekahjansenvanrensburg",
    "FR"
+  ],
+  [
+   "hiba_malika_belahcich",
+   "MA"
   ]
  ],
  "past": [
@@ -746,6 +755,16 @@
    ],
    "cids": {
     "zelisaw_zrodowski_keys": "18122449115073815"
+   }
+  },
+  "MA": {
+   "by": "hiba_malika_belahcich",
+   "at": "2026-12-04",
+   "fans": [
+    "hiba_malika_belahcich"
+   ],
+   "cids": {
+    "hiba_malika_belahcich": "18014867049001991"
    }
   }
  },
