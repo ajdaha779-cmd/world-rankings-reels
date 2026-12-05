@@ -50,6 +50,12 @@ jobs:
         with:
           path: data/tts
           key: kokoro-v1.0-int8
+      - name: Кэш данных World Bank — запасная копия, если API недоступен (05.12)
+        uses: actions/cache@v4
+        with:
+          path: data/cache
+          key: wb-${{ github.run_id }}
+          restore-keys: wb-
       - name: Установить зависимости
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg

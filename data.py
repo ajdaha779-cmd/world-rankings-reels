@@ -15,13 +15,13 @@ def indicator(ind):
     if not os.path.exists(path) or time.time() - os.path.getmtime(path) > 6 * 86400:
         url = f"https://api.worldbank.org/v2/country/all/indicator/{ind}?format=json&mrnev=1&per_page=20000"
         raw = None
-        for attempt in range(3):
+        for attempt in range(5):  # 05.12: World Bank лежал по 10+ мин (3.12, 5.12) — ждём дольше
             try:
                 with urllib.request.urlopen(url, timeout=60, context=SSL) as r:
                     raw = json.load(r)
                 break
             except Exception:
-                time.sleep(5)
+                time.sleep(15 * (attempt + 1))
         if raw is not None:
             json.dump(raw, open(path, "w"))
         elif not os.path.exists(path):  # нет сети и нет старого кэша
@@ -65,13 +65,13 @@ def history(ind):
     if not os.path.exists(path) or time.time() - os.path.getmtime(path) > 6 * 86400:
         url = f"https://api.worldbank.org/v2/country/all/indicator/{ind}?format=json&date=1960:2030&per_page=30000"
         raw = None
-        for attempt in range(3):
+        for attempt in range(5):  # 05.12: World Bank лежал по 10+ мин (3.12, 5.12) — ждём дольше
             try:
                 with urllib.request.urlopen(url, timeout=120, context=SSL) as r:
                     raw = json.load(r)
                 break
             except Exception:
-                time.sleep(5)
+                time.sleep(15 * (attempt + 1))
         if raw is not None:
             json.dump(raw, open(path, "w"))
         elif not os.path.exists(path):

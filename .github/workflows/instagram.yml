@@ -98,6 +98,13 @@ jobs:
           path: data/tts
           key: kokoro-v1.0-int8
 
+      - name: Кэш данных World Bank — запасная копия, если API недоступен (05.12)
+        if: steps.due.outputs.due == 'true'
+        uses: actions/cache@v4
+        with:
+          path: data/cache
+          key: wb-${{ github.run_id }}
+          restore-keys: wb-
       - name: Установить зависимости
         if: steps.due.outputs.due == 'true'
         run: |
