@@ -21,6 +21,7 @@
 "h2h:CN-DE",
 "h2h:CN-FR",
 "h2h:CN-IN",
+"h2h:CN-IT",
 "h2h:CN-RU",
 "h2h:CN-US",
 "h2h:DE-LK",
@@ -42,6 +43,7 @@
 "race:co2:africa",
 "race:co2:americas",
 "race:co2:europe",
+"race:co2:exussr",
 "race:danger:americas",
 "race:danger:asia",
 "race:danger:europe",
@@ -68,5 +70,6 @@
 "race:rich:asia",
 "race:rich:exussr",
 "race:rich:world",
-"shrink:asia"
+"shrink:asia",
+"unequal:world"
 ]
