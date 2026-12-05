@@ -7,7 +7,9 @@
   "FR": 1,
   "MA": 1,
   "DE": 1,
-  "DZ": 1
+  "DZ": 1,
+  "LT": 1,
+  "EE": 1
  },
  "fans": {
   "EG": {
@@ -30,6 +32,12 @@
   },
   "DZ": {
    "the_austrian_painter_fr": 1
+  },
+  "LT": {
+   "fur6.k": 1
+  },
+  "EE": {
+   "fur6.k": 1
   }
  },
  "counted": [
@@ -39,7 +47,9 @@
   "18130375418476033:bekahjansenvanrensburg:FR",
   "18157014202550122:hiba_malika_belahcich:MA",
   "17945687436389159:felitheskyelight:DE",
-  "17945687436389159:the_austrian_painter_fr:DZ"
+  "17945687436389159:the_austrian_painter_fr:DZ",
+  "17889874086584878:fur6.k:LT",
+  "17889874086584878:fur6.k:EE"
  ],
  "recent": [
   [
@@ -69,6 +79,14 @@
   [
    "the_austrian_painter_fr",
    "DZ"
+  ],
+  [
+   "fur6.k",
+   "LT"
+  ],
+  [
+   "fur6.k",
+   "EE"
   ]
  ],
  "past": [
@@ -772,6 +790,26 @@
    ],
    "cids": {
     "felitheskyelight": "17981843025162292"
+   }
+  },
+  "LT": {
+   "by": "fur6.k",
+   "at": "2026-12-05",
+   "fans": [
+    "fur6.k"
+   ],
+   "cids": {
+    "fur6.k": "18481119391140160"
+   }
+  },
+  "EE": {
+   "by": "fur6.k",
+   "at": "2026-12-05",
+   "fans": [
+    "fur6.k"
+   ],
+   "cids": {
+    "fur6.k": "18481119391140160"
    }
   }
  },
