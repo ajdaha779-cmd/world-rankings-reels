@@ -9,7 +9,9 @@
   "DE": 1,
   "DZ": 1,
   "LT": 1,
-  "EE": 1
+  "EE": 1,
+  "AE": 1,
+  "CH": 1
  },
  "fans": {
   "EG": {
@@ -38,6 +40,12 @@
   },
   "EE": {
    "fur6.k": 1
+  },
+  "AE": {
+   "itx_4bood": 1
+  },
+  "CH": {
+   "mert_bayramoglu1": 1
   }
  },
  "counted": [
@@ -49,7 +57,9 @@
   "17945687436389159:felitheskyelight:DE",
   "17945687436389159:the_austrian_painter_fr:DZ",
   "17889874086584878:fur6.k:LT",
-  "17889874086584878:fur6.k:EE"
+  "17889874086584878:fur6.k:EE",
+  "18007215252033416:itx_4bood:AE",
+  "18007215252033416:mert_bayramoglu1:CH"
  ],
  "recent": [
   [
@@ -87,6 +97,14 @@
   [
    "fur6.k",
    "EE"
+  ],
+  [
+   "itx_4bood",
+   "AE"
+  ],
+  [
+   "mert_bayramoglu1",
+   "CH"
   ]
  ],
  "past": [
@@ -810,6 +828,26 @@
    ],
    "cids": {
     "fur6.k": "18481119391140160"
+   }
+  },
+  "AE": {
+   "by": "itx_4bood",
+   "at": "2026-12-05",
+   "fans": [
+    "itx_4bood"
+   ],
+   "cids": {
+    "itx_4bood": "17950076697363607"
+   }
+  },
+  "CH": {
+   "by": "mert_bayramoglu1",
+   "at": "2026-12-05",
+   "fans": [
+    "mert_bayramoglu1"
+   ],
+   "cids": {
+    "mert_bayramoglu1": "17929742307199394"
    }
   }
  },
