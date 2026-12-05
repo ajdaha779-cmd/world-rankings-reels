@@ -9,9 +9,10 @@
   "DE": 1,
   "DZ": 1,
   "LT": 1,
-  "EE": 1,
+  "EE": 2,
   "AE": 1,
-  "CH": 1
+  "CH": 1,
+  "SA": 1
  },
  "fans": {
   "EG": {
@@ -39,13 +40,17 @@
    "fur6.k": 1
   },
   "EE": {
-   "fur6.k": 1
+   "fur6.k": 1,
+   "qurkrupisara": 1
   },
   "AE": {
    "itx_4bood": 1
   },
   "CH": {
    "mert_bayramoglu1": 1
+  },
+  "SA": {
+   "nowfal_also": 1
   }
  },
  "counted": [
@@ -59,7 +64,9 @@
   "17889874086584878:fur6.k:LT",
   "17889874086584878:fur6.k:EE",
   "18007215252033416:itx_4bood:AE",
-  "18007215252033416:mert_bayramoglu1:CH"
+  "18007215252033416:mert_bayramoglu1:CH",
+  "18007215252033416:qurkrupisara:EE",
+  "18007215252033416:nowfal_also:SA"
  ],
  "recent": [
   [
@@ -105,6 +112,14 @@
   [
    "mert_bayramoglu1",
    "CH"
+  ],
+  [
+   "qurkrupisara",
+   "EE"
+  ],
+  [
+   "nowfal_also",
+   "SA"
   ]
  ],
  "past": [
@@ -824,10 +839,12 @@
    "by": "fur6.k",
    "at": "2026-12-05",
    "fans": [
-    "fur6.k"
+    "fur6.k",
+    "qurkrupisara"
    ],
    "cids": {
-    "fur6.k": "18481119391140160"
+    "fur6.k": "18481119391140160",
+    "qurkrupisara": "17942227269123653"
    }
   },
   "AE": {
@@ -848,6 +865,16 @@
    ],
    "cids": {
     "mert_bayramoglu1": "17929742307199394"
+   }
+  },
+  "SA": {
+   "by": "nowfal_also",
+   "at": "2026-12-05",
+   "fans": [
+    "nowfal_also"
+   ],
+   "cids": {
+    "nowfal_also": "18461701981126168"
    }
   }
  },
