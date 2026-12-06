@@ -243,8 +243,7 @@
    "by": "saro0onh18",
    "at": "2026-11-11",
    "fans": [
-    "saro0onh18",
-    "joshieig"
+    "saro0onh18"
    ],
    "cids": {
     "saro0onh18": "18176088733397388",
@@ -258,8 +257,7 @@
    "fans": [
     "ay_han8136",
     "chathatajpreet",
-    "itz_amarboi",
-    "joshieig"
+    "itz_amarboi"
    ],
    "cids": {
     "ay_han8136": "17908626210668454",
@@ -356,8 +354,7 @@
    "by": "milutin2016",
    "at": "2026-11-16",
    "fans": [
-    "milutin2016",
-    "sipatieh_osiosiosi"
+    "milutin2016"
    ],
    "cids": {
     "milutin2016": "18148684372563761",
@@ -668,8 +665,7 @@
    "by": "zyroxfx0",
    "at": "2026-11-25",
    "fans": [
-    "zyroxfx0",
-    "sipatieh_osiosiosi"
+    "zyroxfx0"
    ],
    "cids": {
     "zyroxfx0": "17960261643281554",
@@ -871,58 +867,6 @@
     "omarico67saad8": "18143920681727286"
    }
   },
-  "DE": {
-   "by": "felitheskyelight",
-   "at": "2026-12-04",
-   "fans": [
-    "felitheskyelight"
-   ],
-   "cids": {
-    "felitheskyelight": "17981843025162292"
-   }
-  },
-  "LT": {
-   "by": "fur6.k",
-   "at": "2026-12-05",
-   "fans": [
-    "fur6.k"
-   ],
-   "cids": {
-    "fur6.k": "18481119391140160"
-   }
-  },
-  "EE": {
-   "by": "fur6.k",
-   "at": "2026-12-05",
-   "fans": [
-    "fur6.k",
-    "qurkrupisara"
-   ],
-   "cids": {
-    "fur6.k": "18481119391140160",
-    "qurkrupisara": "17942227269123653"
-   }
-  },
-  "AE": {
-   "by": "itx_4bood",
-   "at": "2026-12-05",
-   "fans": [
-    "itx_4bood"
-   ],
-   "cids": {
-    "itx_4bood": "17950076697363607"
-   }
-  },
-  "CH": {
-   "by": "mert_bayramoglu1",
-   "at": "2026-12-05",
-   "fans": [
-    "mert_bayramoglu1"
-   ],
-   "cids": {
-    "mert_bayramoglu1": "17929742307199394"
-   }
-  },
   "SA": {
    "by": "nowfal_also",
    "at": "2026-12-05",
@@ -934,10 +878,9 @@
    }
   },
   "LV": {
-   "by": "carl_k_4",
+   "by": "justadude.8710713",
    "at": "2026-12-06",
    "fans": [
-    "carl_k_4",
     "justadude.8710713"
    ],
    "cids": {
@@ -1006,7 +949,9 @@
   "PH",
   "IT",
   "TN",
-  "EG"
+  "EG",
+  "SA",
+  "LV"
  ],
  "fans_shown": [
   "AZ:sardvr",
@@ -1093,9 +1038,11 @@
   "IT:leontherobloxfan_rblx",
   "TN:itz_amarboi",
   "RU:mehemmed.4226",
-  "EG:omarico67saad8"
+  "EG:omarico67saad8",
+  "SA:nowfal_also",
+  "LV:justadude.8710713"
  ],
- "map_at": "2026-12-04T17:08:32.334400Z",
+ "map_at": "2026-12-06T19:05:43.174558Z",
  "notified": [
   "RU:zoktay_16_",
   "IR:ay_han8136",
@@ -1185,7 +1132,9 @@
   "IT:leontherobloxfan_rblx",
   "TN:itz_amarboi",
   "RU:mehemmed.4226",
-  "EG:omarico67saad8"
+  "EG:omarico67saad8",
+  "SA:nowfal_also",
+  "LV:justadude.8710713"
  ],
  "blocked": [
   "anurag.kairi",
@@ -1247,7 +1196,15 @@
   "tkhjvhn",
   "bekahjansenvanrensburg",
   "hiba_malika_belahcich",
-  "zelisaw_zrodowski_keys"
+  "zelisaw_zrodowski_keys",
+  "carl_k_4",
+  "felitheskyelight",
+  "fur6.k",
+  "itx_4bood",
+  "joshieig",
+  "mert_bayramoglu1",
+  "qurkrupisara",
+  "sipatieh_osiosiosi"
  ],
  "mention_ok": [
   "ay_han8136",
@@ -1289,6 +1246,8 @@
   "sombrerotequilaq",
   "the_austrian_painter_fr",
   "mehemmed.4226",
-  "omarico67saad8"
+  "omarico67saad8",
+  "justadude.8710713",
+  "nowfal_also"
  ]
 }
