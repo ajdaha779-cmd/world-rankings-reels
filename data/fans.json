@@ -16,7 +16,8 @@
   "GB": 1,
   "IS": 1,
   "JP": 1,
-  "LV": 2
+  "LV": 2,
+  "BR": 1
  },
  "fans": {
   "EG": {
@@ -69,6 +70,9 @@
   "LV": {
    "carl_k_4": 1,
    "justadude.8710713": 1
+  },
+  "BR": {
+   "masonwatsonofficial": 1
   }
  },
  "counted": [
@@ -90,7 +94,8 @@
   "18007215252033416:sipatieh_osiosiosi:IS",
   "18007215252033416:sipatieh_osiosiosi:JP",
   "18111741314340067:carl_k_4:LV",
-  "18111741314340067:justadude.8710713:LV"
+  "18111741314340067:justadude.8710713:LV",
+  "18196506382392438:masonwatsonofficial:BR"
  ],
  "recent": [
   [
@@ -168,6 +173,10 @@
   [
    "justadude.8710713",
    "LV"
+  ],
+  [
+   "masonwatsonofficial",
+   "BR"
   ]
  ],
  "past": [
@@ -439,11 +448,13 @@
    "at": "2026-11-19",
    "fans": [
     "davilucasss_11",
-    "itz_amarboi"
+    "itz_amarboi",
+    "masonwatsonofficial"
    ],
    "cids": {
     "davilucasss_11": "17946511152376047",
-    "itz_amarboi": "18346919974278943"
+    "itz_amarboi": "18346919974278943",
+    "masonwatsonofficial": "17915450901581629"
    }
   },
   "KG": {
