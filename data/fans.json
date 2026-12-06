@@ -13,7 +13,10 @@
   "AE": 1,
   "CH": 1,
   "SA": 1,
-  "GB": 1
+  "GB": 1,
+  "IS": 1,
+  "JP": 1,
+  "LV": 2
  },
  "fans": {
   "EG": {
@@ -56,6 +59,16 @@
   },
   "GB": {
    "joshieig": 1
+  },
+  "IS": {
+   "sipatieh_osiosiosi": 1
+  },
+  "JP": {
+   "sipatieh_osiosiosi": 1
+  },
+  "LV": {
+   "carl_k_4": 1,
+   "justadude.8710713": 1
   }
  },
  "counted": [
@@ -73,7 +86,11 @@
   "18007215252033416:qurkrupisara:EE",
   "18007215252033416:nowfal_also:SA",
   "18007215252033416:joshieig:GB",
-  "18007215252033416:joshieig:FR"
+  "18007215252033416:joshieig:FR",
+  "18007215252033416:sipatieh_osiosiosi:IS",
+  "18007215252033416:sipatieh_osiosiosi:JP",
+  "18111741314340067:carl_k_4:LV",
+  "18111741314340067:justadude.8710713:LV"
  ],
  "recent": [
   [
@@ -135,6 +152,22 @@
   [
    "joshieig",
    "FR"
+  ],
+  [
+   "sipatieh_osiosiosi",
+   "IS"
+  ],
+  [
+   "sipatieh_osiosiosi",
+   "JP"
+  ],
+  [
+   "carl_k_4",
+   "LV"
+  ],
+  [
+   "justadude.8710713",
+   "LV"
   ]
  ],
  "past": [
@@ -323,10 +356,12 @@
    "by": "milutin2016",
    "at": "2026-11-16",
    "fans": [
-    "milutin2016"
+    "milutin2016",
+    "sipatieh_osiosiosi"
    ],
    "cids": {
-    "milutin2016": "18148684372563761"
+    "milutin2016": "18148684372563761",
+    "sipatieh_osiosiosi": "18121218851088646"
    }
   },
   "IL": {
@@ -633,10 +668,12 @@
    "by": "zyroxfx0",
    "at": "2026-11-25",
    "fans": [
-    "zyroxfx0"
+    "zyroxfx0",
+    "sipatieh_osiosiosi"
    ],
    "cids": {
-    "zyroxfx0": "17960261643281554"
+    "zyroxfx0": "17960261643281554",
+    "sipatieh_osiosiosi": "18121218851088646"
    }
   },
   "NG": {
@@ -894,6 +931,18 @@
    ],
    "cids": {
     "nowfal_also": "18461701981126168"
+   }
+  },
+  "LV": {
+   "by": "carl_k_4",
+   "at": "2026-12-06",
+   "fans": [
+    "carl_k_4",
+    "justadude.8710713"
+   ],
+   "cids": {
+    "carl_k_4": "17969572523982508",
+    "justadude.8710713": "18125074580049738"
    }
   }
  },
