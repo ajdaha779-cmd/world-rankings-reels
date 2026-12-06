@@ -100,7 +100,9 @@ def main():
                 item = request_item(req["a"], req["b"], used, by=req["users"])
                 print(f"заказ зрителей YouTube: {req['a']}-{req['b']} ({req['votes']} голосов)", flush=True)
                 if not item:
-                    yt_requests.mark(req, None, None)
+                    import data
+                    if not data.OFFLINE:  # 06.12: при сбое World Bank заказ не списываем — сделаем в другой день
+                        yt_requests.mark(req, None, None)
                     req = None
         item = item or next_item(i, used, rng, avoid=recent[-2:], kind=kind)
         if not item:

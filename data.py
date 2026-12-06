@@ -7,11 +7,14 @@ CACHE = os.path.join(BASE, "data", "cache")
 os.makedirs(CACHE, exist_ok=True)
 MAX_AGE_YEARS = 6
 SSL = ssl.create_default_context(cafile=certifi.where())
+OFFLINE = set()  # 06.12: показатели, которые не скачались и нет кэша — темы с ними пропускаются, запуск не падает
 
 
 def indicator(ind):
     """{iso2: (value, year)} — последнее непустое значение по каждой стране."""
     path = os.path.join(CACHE, f"{ind}.json")
+    if ind in OFFLINE and not os.path.exists(path):
+        return {}
     if not os.path.exists(path) or time.time() - os.path.getmtime(path) > 6 * 86400:
         url = f"https://api.worldbank.org/v2/country/all/indicator/{ind}?format=json&mrnev=1&per_page=20000"
         raw = None
@@ -25,7 +28,9 @@ def indicator(ind):
         if raw is not None:
             json.dump(raw, open(path, "w"))
         elif not os.path.exists(path):  # нет сети и нет старого кэша
-            raise RuntimeError(f"World Bank API недоступен: {ind}")
+            print(f"⚠️ World Bank API недоступен: {ind} — темы с ним пропускаю", flush=True)
+            OFFLINE.add(ind)
+            return {}
     raw = json.load(open(path))
     min_year = datetime.date.today().year - MAX_AGE_YEARS
     out = {}
@@ -62,6 +67,8 @@ def ranking(topic, group, top_n=15, min_n=8):
 def history(ind):
     """{iso2: {год: значение}} — вся история с 1960 г. (для гонки графиков)."""
     path = os.path.join(CACHE, f"hist_{ind}.json")
+    if ind in OFFLINE and not os.path.exists(path):
+        return {}
     if not os.path.exists(path) or time.time() - os.path.getmtime(path) > 6 * 86400:
         url = f"https://api.worldbank.org/v2/country/all/indicator/{ind}?format=json&date=1960:2030&per_page=30000"
         raw = None
@@ -75,7 +82,9 @@ def history(ind):
         if raw is not None:
             json.dump(raw, open(path, "w"))
         elif not os.path.exists(path):
-            raise RuntimeError(f"World Bank API недоступен: {ind}")
+            print(f"⚠️ World Bank API недоступен: {ind} — темы с ним пропускаю", flush=True)
+            OFFLINE.add(ind)
+            return {}
     raw = json.load(open(path))
     out = {}
     for row in raw[1] or []:
