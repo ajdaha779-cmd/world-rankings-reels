@@ -4,7 +4,7 @@
   "EG": 1,
   "RU": 1,
   "IN": 1,
-  "FR": 1,
+  "FR": 2,
   "MA": 1,
   "DE": 1,
   "DZ": 1,
@@ -12,7 +12,8 @@
   "EE": 2,
   "AE": 1,
   "CH": 1,
-  "SA": 1
+  "SA": 1,
+  "GB": 1
  },
  "fans": {
   "EG": {
@@ -25,7 +26,8 @@
    "tkhjvhn": 1
   },
   "FR": {
-   "bekahjansenvanrensburg": 1
+   "bekahjansenvanrensburg": 1,
+   "joshieig": 1
   },
   "MA": {
    "hiba_malika_belahcich": 1
@@ -51,6 +53,9 @@
   },
   "SA": {
    "nowfal_also": 1
+  },
+  "GB": {
+   "joshieig": 1
   }
  },
  "counted": [
@@ -66,7 +71,9 @@
   "18007215252033416:itx_4bood:AE",
   "18007215252033416:mert_bayramoglu1:CH",
   "18007215252033416:qurkrupisara:EE",
-  "18007215252033416:nowfal_also:SA"
+  "18007215252033416:nowfal_also:SA",
+  "18007215252033416:joshieig:GB",
+  "18007215252033416:joshieig:FR"
  ],
  "recent": [
   [
@@ -120,6 +127,14 @@
   [
    "nowfal_also",
    "SA"
+  ],
+  [
+   "joshieig",
+   "GB"
+  ],
+  [
+   "joshieig",
+   "FR"
   ]
  ],
  "past": [
@@ -195,11 +210,13 @@
    "by": "saro0onh18",
    "at": "2026-11-11",
    "fans": [
-    "saro0onh18"
+    "saro0onh18",
+    "joshieig"
    ],
    "cids": {
     "saro0onh18": "18176088733397388",
-    "bekahjansenvanrensburg": "18655837798037741"
+    "bekahjansenvanrensburg": "18655837798037741",
+    "joshieig": "18141030205643885"
    }
   },
   "GB": {
@@ -208,12 +225,14 @@
    "fans": [
     "ay_han8136",
     "chathatajpreet",
-    "itz_amarboi"
+    "itz_amarboi",
+    "joshieig"
    ],
    "cids": {
     "ay_han8136": "17908626210668454",
     "chathatajpreet": "18444453328176488",
-    "itz_amarboi": "18480984976140849"
+    "itz_amarboi": "18480984976140849",
+    "joshieig": "18141030205643885"
    }
   },
   "AR": {
