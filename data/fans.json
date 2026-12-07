@@ -1,9 +1,22 @@
 {
  "season": "2026-W50",
- "points": {},
- "fans": {},
- "counted": [],
- "recent": [],
+ "points": {
+  "MY": 1
+ },
+ "fans": {
+  "MY": {
+   "ferguspohhaoyang1": 1
+  }
+ },
+ "counted": [
+  "18085450337749202:ferguspohhaoyang1:MY"
+ ],
+ "recent": [
+  [
+   "ferguspohhaoyang1",
+   "MY"
+  ]
+ ],
  "past": [
   {
    "season": "2026-W46",
@@ -312,11 +325,13 @@
    "at": "2026-11-20",
    "fans": [
     "ashley._ed",
-    "aarav.aarav85"
+    "aarav.aarav85",
+    "ferguspohhaoyang1"
    ],
    "cids": {
     "ashley._ed": "17994624000079153",
-    "aarav.aarav85": "18084346328710861"
+    "aarav.aarav85": "18084346328710861",
+    "ferguspohhaoyang1": "17993133138077778"
    }
   },
   "TR": {
