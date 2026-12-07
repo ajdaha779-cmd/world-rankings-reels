@@ -1,184 +1,9 @@
 {
- "season": "2026-W49",
- "points": {
-  "EG": 1,
-  "RU": 1,
-  "IN": 1,
-  "FR": 2,
-  "MA": 1,
-  "DE": 1,
-  "DZ": 1,
-  "LT": 1,
-  "EE": 2,
-  "AE": 1,
-  "CH": 1,
-  "SA": 1,
-  "GB": 1,
-  "IS": 1,
-  "JP": 1,
-  "LV": 2,
-  "BR": 1
- },
- "fans": {
-  "EG": {
-   "omarico67saad8": 1
-  },
-  "RU": {
-   "mehemmed.4226": 1
-  },
-  "IN": {
-   "tkhjvhn": 1
-  },
-  "FR": {
-   "bekahjansenvanrensburg": 1,
-   "joshieig": 1
-  },
-  "MA": {
-   "hiba_malika_belahcich": 1
-  },
-  "DE": {
-   "felitheskyelight": 1
-  },
-  "DZ": {
-   "the_austrian_painter_fr": 1
-  },
-  "LT": {
-   "fur6.k": 1
-  },
-  "EE": {
-   "fur6.k": 1,
-   "qurkrupisara": 1
-  },
-  "AE": {
-   "itx_4bood": 1
-  },
-  "CH": {
-   "mert_bayramoglu1": 1
-  },
-  "SA": {
-   "nowfal_also": 1
-  },
-  "GB": {
-   "joshieig": 1
-  },
-  "IS": {
-   "sipatieh_osiosiosi": 1
-  },
-  "JP": {
-   "sipatieh_osiosiosi": 1
-  },
-  "LV": {
-   "carl_k_4": 1,
-   "justadude.8710713": 1
-  },
-  "BR": {
-   "masonwatsonofficial": 1
-  }
- },
- "counted": [
-  "18158550769523221:omarico67saad8:EG",
-  "18125286257284047:mehemmed.4226:RU",
-  "18111551585346635:tkhjvhn:IN",
-  "18130375418476033:bekahjansenvanrensburg:FR",
-  "18157014202550122:hiba_malika_belahcich:MA",
-  "17945687436389159:felitheskyelight:DE",
-  "17945687436389159:the_austrian_painter_fr:DZ",
-  "17889874086584878:fur6.k:LT",
-  "17889874086584878:fur6.k:EE",
-  "18007215252033416:itx_4bood:AE",
-  "18007215252033416:mert_bayramoglu1:CH",
-  "18007215252033416:qurkrupisara:EE",
-  "18007215252033416:nowfal_also:SA",
-  "18007215252033416:joshieig:GB",
-  "18007215252033416:joshieig:FR",
-  "18007215252033416:sipatieh_osiosiosi:IS",
-  "18007215252033416:sipatieh_osiosiosi:JP",
-  "18111741314340067:carl_k_4:LV",
-  "18111741314340067:justadude.8710713:LV",
-  "18196506382392438:masonwatsonofficial:BR"
- ],
- "recent": [
-  [
-   "omarico67saad8",
-   "EG"
-  ],
-  [
-   "mehemmed.4226",
-   "RU"
-  ],
-  [
-   "tkhjvhn",
-   "IN"
-  ],
-  [
-   "bekahjansenvanrensburg",
-   "FR"
-  ],
-  [
-   "hiba_malika_belahcich",
-   "MA"
-  ],
-  [
-   "felitheskyelight",
-   "DE"
-  ],
-  [
-   "the_austrian_painter_fr",
-   "DZ"
-  ],
-  [
-   "fur6.k",
-   "LT"
-  ],
-  [
-   "fur6.k",
-   "EE"
-  ],
-  [
-   "itx_4bood",
-   "AE"
-  ],
-  [
-   "mert_bayramoglu1",
-   "CH"
-  ],
-  [
-   "qurkrupisara",
-   "EE"
-  ],
-  [
-   "nowfal_also",
-   "SA"
-  ],
-  [
-   "joshieig",
-   "GB"
-  ],
-  [
-   "joshieig",
-   "FR"
-  ],
-  [
-   "sipatieh_osiosiosi",
-   "IS"
-  ],
-  [
-   "sipatieh_osiosiosi",
-   "JP"
-  ],
-  [
-   "carl_k_4",
-   "LV"
-  ],
-  [
-   "justadude.8710713",
-   "LV"
-  ],
-  [
-   "masonwatsonofficial",
-   "BR"
-  ]
- ],
+ "season": "2026-W50",
+ "points": {},
+ "fans": {},
+ "counted": [],
+ "recent": [],
  "past": [
   {
    "season": "2026-W46",
@@ -194,6 +19,11 @@
    "season": "2026-W48",
    "code": "RO",
    "points": 3
+  },
+  {
+   "season": "2026-W49",
+   "code": "FR",
+   "points": 2
   }
  ],
  "lit": {
