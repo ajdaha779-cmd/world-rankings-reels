@@ -1,22 +1,34 @@
 {
  "season": "2026-W50",
  "points": {
-  "MY": 1,
-  "UZ": 2
+  "MY": 2,
+  "UZ": 2,
+  "FI": 1,
+  "CY": 1
  },
  "fans": {
   "MY": {
-   "ferguspohhaoyang1": 1
+   "ferguspohhaoyang1": 1,
+   "qatar_airways_ptfs_official": 1
   },
   "UZ": {
    "e853edr": 1,
    "saidahmaddavronov": 1
+  },
+  "FI": {
+   "mipequad": 1
+  },
+  "CY": {
+   "haliltorer2015": 1
   }
  },
  "counted": [
   "18085450337749202:ferguspohhaoyang1:MY",
   "18141192487730604:e853edr:UZ",
-  "18141192487730604:saidahmaddavronov:UZ"
+  "18141192487730604:saidahmaddavronov:UZ",
+  "17961657330277781:mipequad:FI",
+  "17961657330277781:qatar_airways_ptfs_official:MY",
+  "17961657330277781:haliltorer2015:CY"
  ],
  "recent": [
   [
@@ -30,6 +42,18 @@
   [
    "saidahmaddavronov",
    "UZ"
+  ],
+  [
+   "mipequad",
+   "FI"
+  ],
+  [
+   "qatar_airways_ptfs_official",
+   "MY"
+  ],
+  [
+   "haliltorer2015",
+   "CY"
   ]
  ],
  "past": [
@@ -339,12 +363,14 @@
    "at": "2026-11-20",
    "fans": [
     "ashley._ed",
-    "aarav.aarav85"
+    "aarav.aarav85",
+    "qatar_airways_ptfs_official"
    ],
    "cids": {
     "ashley._ed": "17994624000079153",
     "aarav.aarav85": "18084346328710861",
-    "ferguspohhaoyang1": "17993133138077778"
+    "ferguspohhaoyang1": "17993133138077778",
+    "qatar_airways_ptfs_official": "18143392003729837"
    }
   },
   "TR": {
@@ -757,6 +783,26 @@
    "cids": {
     "carl_k_4": "17969572523982508",
     "justadude.8710713": "18125074580049738"
+   }
+  },
+  "FI": {
+   "by": "mipequad",
+   "at": "2026-12-08",
+   "fans": [
+    "mipequad"
+   ],
+   "cids": {
+    "mipequad": "18653172022003236"
+   }
+  },
+  "CY": {
+   "by": "haliltorer2015",
+   "at": "2026-12-08",
+   "fans": [
+    "haliltorer2015"
+   ],
+   "cids": {
+    "haliltorer2015": "18095734535222068"
    }
   }
  },
