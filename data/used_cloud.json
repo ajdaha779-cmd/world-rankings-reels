@@ -73,6 +73,7 @@
 "map:2026-12-04",
 "map:2026-12-06",
 "movein:mideast",
+"moveout:mideast",
 "neutral:RU-UA",
 "old:africa",
 "poor:g20",
@@ -129,6 +130,7 @@
 "womendanger:mideast",
 "womendanger:world",
 "womensafe:asia",
+"womensafe:mideast",
 "youthjobs:asia",
 "youthjobs:mideast"
 ]

@@ -2,19 +2,21 @@
  "season": "2026-W50",
  "points": {
   "MY": 1,
-  "UZ": 1
+  "UZ": 2
  },
  "fans": {
   "MY": {
    "ferguspohhaoyang1": 1
   },
   "UZ": {
-   "e853edr": 1
+   "e853edr": 1,
+   "saidahmaddavronov": 1
   }
  },
  "counted": [
   "18085450337749202:ferguspohhaoyang1:MY",
-  "18141192487730604:e853edr:UZ"
+  "18141192487730604:e853edr:UZ",
+  "18141192487730604:saidahmaddavronov:UZ"
  ],
  "recent": [
   [
@@ -23,6 +25,10 @@
   ],
   [
    "e853edr",
+   "UZ"
+  ],
+  [
+   "saidahmaddavronov",
    "UZ"
   ]
  ],
@@ -489,11 +495,13 @@
    "at": "2026-11-25",
    "fans": [
     "zyroxfx0",
-    "e853edr"
+    "e853edr",
+    "saidahmaddavronov"
    ],
    "cids": {
     "zyroxfx0": "18377209255209369",
-    "e853edr": "18114753254617686"
+    "e853edr": "18114753254617686",
+    "saidahmaddavronov": "18226282633342679"
    }
   },
   "KZ": {
