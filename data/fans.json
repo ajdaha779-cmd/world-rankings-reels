@@ -1,20 +1,29 @@
 {
  "season": "2026-W50",
  "points": {
-  "MY": 1
+  "MY": 1,
+  "UZ": 1
  },
  "fans": {
   "MY": {
    "ferguspohhaoyang1": 1
+  },
+  "UZ": {
+   "e853edr": 1
   }
  },
  "counted": [
-  "18085450337749202:ferguspohhaoyang1:MY"
+  "18085450337749202:ferguspohhaoyang1:MY",
+  "18141192487730604:e853edr:UZ"
  ],
  "recent": [
   [
    "ferguspohhaoyang1",
    "MY"
+  ],
+  [
+   "e853edr",
+   "UZ"
   ]
  ],
  "past": [
@@ -479,10 +488,12 @@
    "by": "zyroxfx0",
    "at": "2026-11-25",
    "fans": [
-    "zyroxfx0"
+    "zyroxfx0",
+    "e853edr"
    ],
    "cids": {
-    "zyroxfx0": "18377209255209369"
+    "zyroxfx0": "18377209255209369",
+    "e853edr": "18114753254617686"
    }
   },
   "KZ": {
