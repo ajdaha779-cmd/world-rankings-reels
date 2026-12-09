@@ -6,7 +6,7 @@
   YouTube   — data/youtube_stats.json (make_batch.py обновляет через API перед пачкой; тему узнаём по названию).
 Мало роликов по теме → множитель ближе к 1 (сглаживание), пределы 0.4…3.
 """
-import json, math, os, re
+import datetime, json, math, os, re
 
 from catalog import BASE, TOPICS, RACE_TOPICS, GROUPS
 
@@ -69,8 +69,12 @@ def _rows():
     rows = []
     try:
         if YOUTUBE:
-            for v in json.load(open(YT_STATS)):
-                rows.append((*classify(v["title"]), v["views"]))
+            # 09.12: свежие (<36 ч) ещё набирают — не считаем; последние 30 — вдвое (дуэли: за всё время 415, сейчас 81)
+            cut = (datetime.datetime.utcnow() - datetime.timedelta(hours=36)).strftime("%Y-%m-%dT%H:%M")
+            vids = [v for v in json.load(open(YT_STATS)) if v["published"][:16] <= cut]
+            for i, v in enumerate(vids):
+                for _ in range(2 if i >= len(vids) - 30 else 1):
+                    rows.append((*classify(v["title"]), v["views"]))
         else:
             for h in json.load(open(IG_HISTORY)):
                 views = (h.get("stats") or {}).get("views")
@@ -96,8 +100,8 @@ def _mult(rows, col, overall):
             acc.setdefault(r[col], []).append(r[3])
     out = {}
     for k, vs in acc.items():
-        n = len(vs)
-        avg = (sum(vs) + PRIOR * overall) / (n + PRIOR)
+        n = len(vs)  # 09.12: по логарифму, как и «норма» — иначе 1 старый вирусный ролик держит формат наверху
+        avg = math.exp((sum(math.log(x) for x in vs) + PRIOR * math.log(overall)) / (n + PRIOR))
         out[k] = max(0.4, min(3.0, avg / overall))
     return out
 
