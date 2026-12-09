@@ -4,7 +4,7 @@
   "MY": 2,
   "UZ": 2,
   "FI": 1,
-  "CY": 1
+  "CY": 2
  },
  "fans": {
   "MY": {
@@ -19,7 +19,7 @@
    "mipequad": 1
   },
   "CY": {
-   "haliltorer2015": 1
+   "haliltorer2015": 2
   }
  },
  "counted": [
@@ -28,7 +28,8 @@
   "18141192487730604:saidahmaddavronov:UZ",
   "17961657330277781:mipequad:FI",
   "17961657330277781:qatar_airways_ptfs_official:MY",
-  "17961657330277781:haliltorer2015:CY"
+  "17961657330277781:haliltorer2015:CY",
+  "17920909947537564:haliltorer2015:CY"
  ],
  "recent": [
   [
