@@ -4,7 +4,8 @@
   "MY": 2,
   "UZ": 2,
   "FI": 1,
-  "CY": 2
+  "CY": 2,
+  "BD": 1
  },
  "fans": {
   "MY": {
@@ -20,6 +21,9 @@
   },
   "CY": {
    "haliltorer2015": 2
+  },
+  "BD": {
+   "irl_uzbekistan": 1
   }
  },
  "counted": [
@@ -29,7 +33,8 @@
   "17961657330277781:mipequad:FI",
   "17961657330277781:qatar_airways_ptfs_official:MY",
   "17961657330277781:haliltorer2015:CY",
-  "17920909947537564:haliltorer2015:CY"
+  "17920909947537564:haliltorer2015:CY",
+  "18168558487495220:irl_uzbekistan:BD"
  ],
  "recent": [
   [
@@ -55,6 +60,10 @@
   [
    "haliltorer2015",
    "CY"
+  ],
+  [
+   "irl_uzbekistan",
+   "BD"
   ]
  ],
  "past": [
@@ -636,10 +645,12 @@
    "by": "zyroxfx0",
    "at": "2026-11-25",
    "fans": [
-    "zyroxfx0"
+    "zyroxfx0",
+    "irl_uzbekistan"
    ],
    "cids": {
-    "zyroxfx0": "18120756142814767"
+    "zyroxfx0": "18120756142814767",
+    "irl_uzbekistan": "18122630594150269"
    }
   },
   "IQ": {
