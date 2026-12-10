@@ -7,7 +7,8 @@
   "CY": 2,
   "BD": 1,
   "SE": 1,
-  "KR": 1
+  "KR": 1,
+  "GT": 1
  },
  "fans": {
   "MY": {
@@ -32,6 +33,9 @@
   },
   "KR": {
    "yugunnue": 1
+  },
+  "GT": {
+   "pfanderjarno": 1
   }
  },
  "counted": [
@@ -44,7 +48,8 @@
   "17920909947537564:haliltorer2015:CY",
   "18168558487495220:irl_uzbekistan:BD",
   "18132994234837528:khawari07:SE",
-  "18168558487495220:yugunnue:KR"
+  "18168558487495220:yugunnue:KR",
+  "18441353827182804:pfanderjarno:GT"
  ],
  "recent": [
   [
@@ -82,6 +87,10 @@
   [
    "yugunnue",
    "KR"
+  ],
+  [
+   "pfanderjarno",
+   "GT"
   ]
  ],
  "past": [
@@ -495,11 +504,13 @@
    "at": "2026-11-24",
    "fans": [
     "prussia_da_best_kingdom",
-    "da_best_femboy_fr_"
+    "da_best_femboy_fr_",
+    "pfanderjarno"
    ],
    "cids": {
     "prussia_da_best_kingdom": "18354084097264227",
-    "da_best_femboy_fr_": "18354084097264227"
+    "da_best_femboy_fr_": "18354084097264227",
+    "pfanderjarno": "18119707781120921"
    }
   },
   "MM": {
@@ -845,6 +856,16 @@
    ],
    "cids": {
     "khawari07": "17983283756964783"
+   }
+  },
+  "EE": {
+   "by": "nordicated_estonia",
+   "at": "2026-12-05",
+   "fans": [
+    "nordicated_estonia"
+   ],
+   "cids": {
+    "nordicated_estonia": "17942227269123653"
    }
   }
  },
