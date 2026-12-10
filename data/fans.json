@@ -8,7 +8,9 @@
   "BD": 1,
   "SE": 1,
   "KR": 1,
-  "GT": 1
+  "GT": 1,
+  "JP": 1,
+  "GR": 1
  },
  "fans": {
   "MY": {
@@ -36,6 +38,12 @@
   },
   "GT": {
    "pfanderjarno": 1
+  },
+  "JP": {
+   "unknown_user008100": 1
+  },
+  "GR": {
+   "unknown_user008100": 1
   }
  },
  "counted": [
@@ -49,7 +57,9 @@
   "18168558487495220:irl_uzbekistan:BD",
   "18132994234837528:khawari07:SE",
   "18168558487495220:yugunnue:KR",
-  "18441353827182804:pfanderjarno:GT"
+  "18441353827182804:pfanderjarno:GT",
+  "18060292295805087:unknown_user008100:JP",
+  "18060292295805087:unknown_user008100:GR"
  ],
  "recent": [
   [
@@ -91,6 +101,14 @@
   [
    "pfanderjarno",
    "GT"
+  ],
+  [
+   "unknown_user008100",
+   "JP"
+  ],
+  [
+   "unknown_user008100",
+   "GR"
   ]
  ],
  "past": [
@@ -435,10 +453,12 @@
    "by": "katopis_",
    "at": "2026-11-20",
    "fans": [
-    "katopis_"
+    "katopis_",
+    "unknown_user008100"
    ],
    "cids": {
-    "katopis_": "18577039306079297"
+    "katopis_": "18577039306079297",
+    "unknown_user008100": "18115101332230233"
    }
   },
   "HU": {
@@ -603,11 +623,13 @@
    "by": "zyroxfx0",
    "at": "2026-11-25",
    "fans": [
-    "zyroxfx0"
+    "zyroxfx0",
+    "unknown_user008100"
    ],
    "cids": {
     "zyroxfx0": "17960261643281554",
-    "sipatieh_osiosiosi": "18121218851088646"
+    "sipatieh_osiosiosi": "18121218851088646",
+    "unknown_user008100": "18115101332230233"
    }
   },
   "NG": {
