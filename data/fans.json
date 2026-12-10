@@ -676,8 +676,7 @@
    "by": "zyroxfx0",
    "at": "2026-11-25",
    "fans": [
-    "zyroxfx0",
-    "irl_uzbekistan"
+    "zyroxfx0"
    ],
    "cids": {
     "zyroxfx0": "18120756142814767",
@@ -857,16 +856,6 @@
    "cids": {
     "khawari07": "17983283756964783"
    }
-  },
-  "EE": {
-   "by": "nordicated_estonia",
-   "at": "2026-12-05",
-   "fans": [
-    "nordicated_estonia"
-   ],
-   "cids": {
-    "nordicated_estonia": "17942227269123653"
-   }
   }
  },
  "lit_shown": [
@@ -931,7 +920,10 @@
   "TN",
   "EG",
   "SA",
-  "LV"
+  "LV",
+  "FI",
+  "CY",
+  "SE"
  ],
  "fans_shown": [
   "AZ:sardvr",
@@ -1020,9 +1012,15 @@
   "RU:mehemmed.4226",
   "EG:omarico67saad8",
   "SA:nowfal_also",
-  "LV:justadude.8710713"
+  "LV:justadude.8710713",
+  "KR:yugunnue",
+  "MY:qatar_airways_ptfs_official",
+  "GT:pfanderjarno",
+  "FI:mipequad",
+  "CY:haliltorer2015",
+  "SE:khawari07"
  ],
- "map_at": "2026-12-08T18:11:26.122994Z",
+ "map_at": "2026-12-10T17:07:22.796736Z",
  "notified": [
   "RU:zoktay_16_",
   "IR:ay_han8136",
@@ -1114,7 +1112,13 @@
   "RU:mehemmed.4226",
   "EG:omarico67saad8",
   "SA:nowfal_also",
-  "LV:justadude.8710713"
+  "LV:justadude.8710713",
+  "KR:yugunnue",
+  "MY:qatar_airways_ptfs_official",
+  "GT:pfanderjarno",
+  "FI:mipequad",
+  "CY:haliltorer2015",
+  "SE:khawari07"
  ],
  "blocked": [
   "anurag.kairi",
@@ -1188,7 +1192,9 @@
   "e853edr",
   "ferguspohhaoyang1",
   "masonwatsonofficial",
-  "saidahmaddavronov"
+  "saidahmaddavronov",
+  "irl_uzbekistan",
+  "nordicated_estonia"
  ],
  "mention_ok": [
   "ay_han8136",
@@ -1232,6 +1238,12 @@
   "mehemmed.4226",
   "omarico67saad8",
   "justadude.8710713",
-  "nowfal_also"
+  "nowfal_also",
+  "haliltorer2015",
+  "khawari07",
+  "mipequad",
+  "pfanderjarno",
+  "qatar_airways_ptfs_official",
+  "yugunnue"
  ]
 }
