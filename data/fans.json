@@ -6,7 +6,8 @@
   "FI": 1,
   "CY": 2,
   "BD": 1,
-  "SE": 1
+  "SE": 1,
+  "KR": 1
  },
  "fans": {
   "MY": {
@@ -28,6 +29,9 @@
   },
   "SE": {
    "khawari07": 1
+  },
+  "KR": {
+   "yugunnue": 1
   }
  },
  "counted": [
@@ -39,7 +43,8 @@
   "17961657330277781:haliltorer2015:CY",
   "17920909947537564:haliltorer2015:CY",
   "18168558487495220:irl_uzbekistan:BD",
-  "18132994234837528:khawari07:SE"
+  "18132994234837528:khawari07:SE",
+  "18168558487495220:yugunnue:KR"
  ],
  "recent": [
   [
@@ -73,6 +78,10 @@
   [
    "khawari07",
    "SE"
+  ],
+  [
+   "yugunnue",
+   "KR"
   ]
  ],
  "past": [
@@ -207,12 +216,14 @@
    "fans": [
     "sumya__bn910",
     "zyroxfx0",
-    "itz_amarboi"
+    "itz_amarboi",
+    "yugunnue"
    ],
    "cids": {
     "sumya__bn910": "18099526211445963",
     "zyroxfx0": "18164025364506490",
-    "itz_amarboi": "17972600840966130"
+    "itz_amarboi": "17972600840966130",
+    "yugunnue": "18121669156817830"
    }
   },
   "SK": {
