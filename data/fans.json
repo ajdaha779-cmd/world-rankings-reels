@@ -10,7 +10,8 @@
   "KR": 1,
   "GT": 1,
   "JP": 1,
-  "GR": 1
+  "GR": 1,
+  "TJ": 1
  },
  "fans": {
   "MY": {
@@ -44,6 +45,9 @@
   },
   "GR": {
    "unknown_user008100": 1
+  },
+  "TJ": {
+   "shonazarov_jyn": 1
   }
  },
  "counted": [
@@ -59,7 +63,8 @@
   "18168558487495220:yugunnue:KR",
   "18441353827182804:pfanderjarno:GT",
   "18060292295805087:unknown_user008100:JP",
-  "18060292295805087:unknown_user008100:GR"
+  "18060292295805087:unknown_user008100:GR",
+  "17946187704101591:shonazarov_jyn:TJ"
  ],
  "recent": [
   [
@@ -109,6 +114,10 @@
   [
    "unknown_user008100",
    "GR"
+  ],
+  [
+   "shonazarov_jyn",
+   "TJ"
   ]
  ],
  "past": [
@@ -881,6 +890,16 @@
    ],
    "cids": {
     "khawari07": "17983283756964783"
+   }
+  },
+  "TJ": {
+   "by": "shonazarov_jyn",
+   "at": "2026-12-11",
+   "fans": [
+    "shonazarov_jyn"
+   ],
+   "cids": {
+    "shonazarov_jyn": "18174057733482146"
    }
   }
  },
