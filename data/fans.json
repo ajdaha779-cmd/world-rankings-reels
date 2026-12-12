@@ -180,8 +180,7 @@
    "by": "sardvr",
    "at": "2026-11-10",
    "fans": [
-    "sardvr",
-    "fatih_mehmed_oficial"
+    "sardvr"
    ],
    "cids": {
     "sardvr": "18376735582301283",
@@ -637,8 +636,7 @@
    "by": "zyroxfx0",
    "at": "2026-11-25",
    "fans": [
-    "zyroxfx0",
-    "fatih_mehmed_oficial"
+    "zyroxfx0"
    ],
    "cids": {
     "zyroxfx0": "18134431945700584",
@@ -926,46 +924,6 @@
    "cids": {
     "khawari07": "17983283756964783"
    }
-  },
-  "TJ": {
-   "by": "shonazarov_jyn",
-   "at": "2026-12-11",
-   "fans": [
-    "shonazarov_jyn"
-   ],
-   "cids": {
-    "shonazarov_jyn": "18174057733482146"
-   }
-  },
-  "MD": {
-   "by": "vladvasile.eu",
-   "at": "2026-12-11",
-   "fans": [
-    "vladvasile.eu"
-   ],
-   "cids": {
-    "vladvasile.eu": "18085297586447744"
-   }
-  },
-  "DE": {
-   "by": "trixs_ig",
-   "at": "2026-12-11",
-   "fans": [
-    "trixs_ig"
-   ],
-   "cids": {
-    "trixs_ig": "18364071202222984"
-   }
-  },
-  "LT": {
-   "by": "corey_krau",
-   "at": "2026-12-11",
-   "fans": [
-    "corey_krau"
-   ],
-   "cids": {
-    "corey_krau": "18132412282856354"
-   }
   }
  },
  "lit_shown": [
@@ -1128,9 +1086,12 @@
   "GT:pfanderjarno",
   "FI:mipequad",
   "CY:haliltorer2015",
-  "SE:khawari07"
+  "SE:khawari07",
+  "MY:singapore_airlines_ptfs",
+  "GR:unknown_user008100",
+  "JP:unknown_user008100"
  ],
- "map_at": "2026-12-10T17:07:22.796736Z",
+ "map_at": "2026-12-12T17:07:20.565078Z",
  "notified": [
   "RU:zoktay_16_",
   "IR:ay_han8136",
@@ -1228,7 +1189,8 @@
   "GT:pfanderjarno",
   "FI:mipequad",
   "CY:haliltorer2015",
-  "SE:khawari07"
+  "SE:khawari07",
+  "MY:singapore_airlines_ptfs"
  ],
  "blocked": [
   "anurag.kairi",
@@ -1304,7 +1266,12 @@
   "masonwatsonofficial",
   "saidahmaddavronov",
   "irl_uzbekistan",
-  "nordicated_estonia"
+  "nordicated_estonia",
+  "corey_krau",
+  "fatih_mehmed_oficial",
+  "shonazarov_jyn",
+  "trixs_ig",
+  "vladvasile.eu"
  ],
  "mention_ok": [
   "ay_han8136",
@@ -1354,6 +1321,8 @@
   "mipequad",
   "pfanderjarno",
   "qatar_airways_ptfs_official",
-  "yugunnue"
+  "yugunnue",
+  "singapore_airlines_ptfs",
+  "unknown_user008100"
  ]
 }
