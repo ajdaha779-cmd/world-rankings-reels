@@ -3,7 +3,7 @@
  "points": {
   "MY": 3,
   "UZ": 2,
-  "FI": 1,
+  "FI": 2,
   "CY": 2,
   "BD": 1,
   "SE": 1,
@@ -27,7 +27,8 @@
    "saidahmaddavronov": 1
   },
   "FI": {
-   "mipequad": 1
+   "mipequad": 1,
+   "anna_emilia199": 1
   },
   "CY": {
    "haliltorer2015": 2
@@ -81,7 +82,8 @@
   "17961657330277781:singapore_airlines_ptfs:MY",
   "18137761501740625:vladvasile.eu:MD",
   "18137761501740625:trixs_ig:DE",
-  "18137761501740625:corey_krau:LT"
+  "18137761501740625:corey_krau:LT",
+  "17899403223616833:anna_emilia199:FI"
  ],
  "recent": [
   [
@@ -151,6 +153,10 @@
   [
    "corey_krau",
    "LT"
+  ],
+  [
+   "anna_emilia199",
+   "FI"
   ]
  ],
  "past": [
@@ -899,10 +905,12 @@
    "by": "mipequad",
    "at": "2026-12-08",
    "fans": [
-    "mipequad"
+    "mipequad",
+    "anna_emilia199"
    ],
    "cids": {
-    "mipequad": "18653172022003236"
+    "mipequad": "18653172022003236",
+    "anna_emilia199": "18113751053338193"
    }
   },
   "CY": {
