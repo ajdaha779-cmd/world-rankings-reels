@@ -1,7 +1,7 @@
 {
  "season": "2026-W50",
  "points": {
-  "MY": 2,
+  "MY": 3,
   "UZ": 2,
   "FI": 1,
   "CY": 2,
@@ -11,12 +11,16 @@
   "GT": 1,
   "JP": 1,
   "GR": 1,
-  "TJ": 1
+  "TJ": 1,
+  "MD": 1,
+  "DE": 1,
+  "LT": 1
  },
  "fans": {
   "MY": {
    "ferguspohhaoyang1": 1,
-   "qatar_airways_ptfs_official": 1
+   "qatar_airways_ptfs_official": 1,
+   "singapore_airlines_ptfs": 1
   },
   "UZ": {
    "e853edr": 1,
@@ -48,6 +52,15 @@
   },
   "TJ": {
    "shonazarov_jyn": 1
+  },
+  "MD": {
+   "vladvasile.eu": 1
+  },
+  "DE": {
+   "trixs_ig": 1
+  },
+  "LT": {
+   "corey_krau": 1
   }
  },
  "counted": [
@@ -64,7 +77,11 @@
   "18441353827182804:pfanderjarno:GT",
   "18060292295805087:unknown_user008100:JP",
   "18060292295805087:unknown_user008100:GR",
-  "17946187704101591:shonazarov_jyn:TJ"
+  "17946187704101591:shonazarov_jyn:TJ",
+  "17961657330277781:singapore_airlines_ptfs:MY",
+  "18137761501740625:vladvasile.eu:MD",
+  "18137761501740625:trixs_ig:DE",
+  "18137761501740625:corey_krau:LT"
  ],
  "recent": [
   [
@@ -118,6 +135,22 @@
   [
    "shonazarov_jyn",
    "TJ"
+  ],
+  [
+   "singapore_airlines_ptfs",
+   "MY"
+  ],
+  [
+   "vladvasile.eu",
+   "MD"
+  ],
+  [
+   "trixs_ig",
+   "DE"
+  ],
+  [
+   "corey_krau",
+   "LT"
   ]
  ],
  "past": [
@@ -432,13 +465,15 @@
    "fans": [
     "ashley._ed",
     "aarav.aarav85",
-    "qatar_airways_ptfs_official"
+    "qatar_airways_ptfs_official",
+    "singapore_airlines_ptfs"
    ],
    "cids": {
     "ashley._ed": "17994624000079153",
     "aarav.aarav85": "18084346328710861",
     "ferguspohhaoyang1": "17993133138077778",
-    "qatar_airways_ptfs_official": "18143392003729837"
+    "qatar_airways_ptfs_official": "18143392003729837",
+    "singapore_airlines_ptfs": "18143392003729837"
    }
   },
   "TR": {
@@ -900,6 +935,36 @@
    ],
    "cids": {
     "shonazarov_jyn": "18174057733482146"
+   }
+  },
+  "MD": {
+   "by": "vladvasile.eu",
+   "at": "2026-12-11",
+   "fans": [
+    "vladvasile.eu"
+   ],
+   "cids": {
+    "vladvasile.eu": "18085297586447744"
+   }
+  },
+  "DE": {
+   "by": "trixs_ig",
+   "at": "2026-12-11",
+   "fans": [
+    "trixs_ig"
+   ],
+   "cids": {
+    "trixs_ig": "18364071202222984"
+   }
+  },
+  "LT": {
+   "by": "corey_krau",
+   "at": "2026-12-11",
+   "fans": [
+    "corey_krau"
+   ],
+   "cids": {
+    "corey_krau": "18132412282856354"
    }
   }
  },
