@@ -2,7 +2,7 @@
  "season": "2026-W50",
  "points": {
   "MY": 3,
-  "UZ": 2,
+  "UZ": 3,
   "FI": 2,
   "CY": 2,
   "BD": 1,
@@ -24,7 +24,8 @@
   },
   "UZ": {
    "e853edr": 1,
-   "saidahmaddavronov": 1
+   "saidahmaddavronov": 1,
+   "falikhannazarov": 1
   },
   "FI": {
    "mipequad": 1,
@@ -83,7 +84,8 @@
   "18137761501740625:vladvasile.eu:MD",
   "18137761501740625:trixs_ig:DE",
   "18137761501740625:corey_krau:LT",
-  "17899403223616833:anna_emilia199:FI"
+  "17899403223616833:anna_emilia199:FI",
+  "17960658471032395:falikhannazarov:UZ"
  ],
  "recent": [
   [
@@ -157,6 +159,10 @@
   [
    "anna_emilia199",
    "FI"
+  ],
+  [
+   "falikhannazarov",
+   "UZ"
   ]
  ],
  "past": [
@@ -630,12 +636,14 @@
    "by": "zyroxfx0",
    "at": "2026-11-25",
    "fans": [
-    "zyroxfx0"
+    "zyroxfx0",
+    "falikhannazarov"
    ],
    "cids": {
     "zyroxfx0": "18377209255209369",
     "e853edr": "18114753254617686",
-    "saidahmaddavronov": "18226282633342679"
+    "saidahmaddavronov": "18226282633342679",
+    "falikhannazarov": "17988814260003828"
    }
   },
   "KZ": {
