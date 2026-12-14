@@ -493,8 +493,7 @@
    "by": "zyroxfx0",
    "at": "2026-11-25",
    "fans": [
-    "zyroxfx0",
-    "falikhannazarov"
+    "zyroxfx0"
    ],
    "cids": {
     "zyroxfx0": "18377209255209369",
@@ -770,8 +769,7 @@
    "by": "mipequad",
    "at": "2026-12-08",
    "fans": [
-    "mipequad",
-    "anna_emilia199"
+    "mipequad"
    ],
    "cids": {
     "mipequad": "18653172022003236",
@@ -796,16 +794,6 @@
    ],
    "cids": {
     "khawari07": "17983283756964783"
-   }
-  },
-  "CZ": {
-   "by": "account__deleted_24356",
-   "at": "2026-12-13",
-   "fans": [
-    "account__deleted_24356"
-   ],
-   "cids": {
-    "account__deleted_24356": "18158153392547349"
    }
   }
  },
@@ -974,7 +962,7 @@
   "GR:unknown_user008100",
   "JP:unknown_user008100"
  ],
- "map_at": "2026-12-12T17:07:20.565078Z",
+ "map_at": "2026-12-14T17:12:12.740079Z",
  "notified": [
   "RU:zoktay_16_",
   "IR:ay_han8136",
@@ -1154,7 +1142,10 @@
   "fatih_mehmed_oficial",
   "shonazarov_jyn",
   "trixs_ig",
-  "vladvasile.eu"
+  "vladvasile.eu",
+  "account__deleted_24356",
+  "anna_emilia199",
+  "falikhannazarov"
  ],
  "mention_ok": [
   "ay_han8136",
