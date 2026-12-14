@@ -1,9 +1,22 @@
 {
  "season": "2026-W51",
- "points": {},
- "fans": {},
- "counted": [],
- "recent": [],
+ "points": {
+  "CZ": 1
+ },
+ "fans": {
+  "CZ": {
+   "account__deleted_24356": 1
+  }
+ },
+ "counted": [
+  "18183321337447284:account__deleted_24356:CZ"
+ ],
+ "recent": [
+  [
+   "account__deleted_24356",
+   "CZ"
+  ]
+ ],
  "past": [
   {
    "season": "2026-W46",
