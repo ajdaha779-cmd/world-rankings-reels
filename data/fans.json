@@ -1,179 +1,9 @@
 {
- "season": "2026-W50",
- "points": {
-  "MY": 3,
-  "UZ": 3,
-  "FI": 2,
-  "CY": 2,
-  "BD": 1,
-  "SE": 1,
-  "KR": 1,
-  "GT": 1,
-  "JP": 1,
-  "GR": 1,
-  "TJ": 1,
-  "MD": 1,
-  "DE": 1,
-  "LT": 1,
-  "CZ": 1
- },
- "fans": {
-  "MY": {
-   "ferguspohhaoyang1": 1,
-   "qatar_airways_ptfs_official": 1,
-   "singapore_airlines_ptfs": 1
-  },
-  "UZ": {
-   "e853edr": 1,
-   "saidahmaddavronov": 1,
-   "falikhannazarov": 1
-  },
-  "FI": {
-   "mipequad": 1,
-   "anna_emilia199": 1
-  },
-  "CY": {
-   "haliltorer2015": 2
-  },
-  "BD": {
-   "irl_uzbekistan": 1
-  },
-  "SE": {
-   "khawari07": 1
-  },
-  "KR": {
-   "yugunnue": 1
-  },
-  "GT": {
-   "pfanderjarno": 1
-  },
-  "JP": {
-   "unknown_user008100": 1
-  },
-  "GR": {
-   "unknown_user008100": 1
-  },
-  "TJ": {
-   "shonazarov_jyn": 1
-  },
-  "MD": {
-   "vladvasile.eu": 1
-  },
-  "DE": {
-   "trixs_ig": 1
-  },
-  "LT": {
-   "corey_krau": 1
-  },
-  "CZ": {
-   "account__deleted_24356": 1
-  }
- },
- "counted": [
-  "18085450337749202:ferguspohhaoyang1:MY",
-  "18141192487730604:e853edr:UZ",
-  "18141192487730604:saidahmaddavronov:UZ",
-  "17961657330277781:mipequad:FI",
-  "17961657330277781:qatar_airways_ptfs_official:MY",
-  "17961657330277781:haliltorer2015:CY",
-  "17920909947537564:haliltorer2015:CY",
-  "18168558487495220:irl_uzbekistan:BD",
-  "18132994234837528:khawari07:SE",
-  "18168558487495220:yugunnue:KR",
-  "18441353827182804:pfanderjarno:GT",
-  "18060292295805087:unknown_user008100:JP",
-  "18060292295805087:unknown_user008100:GR",
-  "17946187704101591:shonazarov_jyn:TJ",
-  "17961657330277781:singapore_airlines_ptfs:MY",
-  "18137761501740625:vladvasile.eu:MD",
-  "18137761501740625:trixs_ig:DE",
-  "18137761501740625:corey_krau:LT",
-  "17899403223616833:anna_emilia199:FI",
-  "17960658471032395:falikhannazarov:UZ",
-  "17979624899943199:account__deleted_24356:CZ"
- ],
- "recent": [
-  [
-   "ferguspohhaoyang1",
-   "MY"
-  ],
-  [
-   "e853edr",
-   "UZ"
-  ],
-  [
-   "saidahmaddavronov",
-   "UZ"
-  ],
-  [
-   "mipequad",
-   "FI"
-  ],
-  [
-   "qatar_airways_ptfs_official",
-   "MY"
-  ],
-  [
-   "haliltorer2015",
-   "CY"
-  ],
-  [
-   "irl_uzbekistan",
-   "BD"
-  ],
-  [
-   "khawari07",
-   "SE"
-  ],
-  [
-   "yugunnue",
-   "KR"
-  ],
-  [
-   "pfanderjarno",
-   "GT"
-  ],
-  [
-   "unknown_user008100",
-   "JP"
-  ],
-  [
-   "unknown_user008100",
-   "GR"
-  ],
-  [
-   "shonazarov_jyn",
-   "TJ"
-  ],
-  [
-   "singapore_airlines_ptfs",
-   "MY"
-  ],
-  [
-   "vladvasile.eu",
-   "MD"
-  ],
-  [
-   "trixs_ig",
-   "DE"
-  ],
-  [
-   "corey_krau",
-   "LT"
-  ],
-  [
-   "anna_emilia199",
-   "FI"
-  ],
-  [
-   "falikhannazarov",
-   "UZ"
-  ],
-  [
-   "account__deleted_24356",
-   "CZ"
-  ]
- ],
+ "season": "2026-W51",
+ "points": {},
+ "fans": {},
+ "counted": [],
+ "recent": [],
  "past": [
   {
    "season": "2026-W46",
@@ -194,6 +24,11 @@
    "season": "2026-W49",
    "code": "FR",
    "points": 2
+  },
+  {
+   "season": "2026-W50",
+   "code": "MY",
+   "points": 3
   }
  ],
  "lit": {
