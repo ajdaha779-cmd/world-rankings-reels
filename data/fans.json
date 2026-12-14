@@ -1,20 +1,29 @@
 {
  "season": "2026-W51",
  "points": {
-  "CZ": 1
+  "CZ": 1,
+  "RW": 1
  },
  "fans": {
   "CZ": {
    "account__deleted_24356": 1
+  },
+  "RW": {
+   "ronaldosfan001": 1
   }
  },
  "counted": [
-  "18183321337447284:account__deleted_24356:CZ"
+  "18183321337447284:account__deleted_24356:CZ",
+  "18021843824812772:ronaldosfan001:RW"
  ],
  "recent": [
   [
    "account__deleted_24356",
    "CZ"
+  ],
+  [
+   "ronaldosfan001",
+   "RW"
   ]
  ],
  "past": [
@@ -688,10 +697,12 @@
    "by": "itz_amarboi",
    "at": "2026-11-26",
    "fans": [
-    "itz_amarboi"
+    "itz_amarboi",
+    "ronaldosfan001"
    ],
    "cids": {
-    "itz_amarboi": "18122877973962226"
+    "itz_amarboi": "18122877973962226",
+    "ronaldosfan001": "17925454926463616"
    }
   },
   "TV": {
