@@ -14,7 +14,7 @@ import hits  # 20.11: что залетает на площадке → эти �
 BIG = set("US CN IN RU JP".split())
 # 23.11 (пользователь: «что не набирает 500 — по максимуму уменьшай»): в Instagram из 81 ролика ≥500 только 10 —
 # danger (4 из 5, медиана 1 654), pop (2 из 4), safe (1 из 1). Остальные темы — ни разу. Только они, пока не кончатся.
-IG_TOPICS = {"danger", "safe", "pop", "boom"}
+IG_TOPICS = {"womendanger", "womensafe", "moveout", "pop", "safe"}  # 16.12: медианы 660–1 330; danger 222, boom 145 — убраны
 
 
 # 23.11: «разведка» — каждый 3-й ролик Instagram пробует новую тему с той же механикой; набрала заметно больше среднего
@@ -186,7 +186,7 @@ def _h2h_items(used, rng, pairs=None):
 
 def _race_items(used, rng, avoid):
     # 20.11: в Instagram h2h слабые (154–160 просм., 4 шт.) — 25%; на YouTube оставляем 60%
-    if "h2h" not in avoid and rng.random() < (0.75 if YOUTUBE else 0):  # 23.11: в Instagram h2h 0 из 3 ≥500 — выкл  # 16.11: «X vs Y по годам»
+    if "h2h" not in avoid and rng.random() < (1.0 if YOUTUBE else 0):  # 16.12: на YouTube — всегда h2h  # 23.11: в Instagram h2h 0 из 3 ≥500 — выкл  # 16.11: «X vs Y по годам»
         yield from _h2h_items(used, rng)
     from race import render_race
     # сильные темы и крупные регионы выпадают чаще (взвешенная случайная сортировка)

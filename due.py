@@ -72,7 +72,7 @@ def is_due(now=None):
              if h.get("at") and h.get("kind") != "map" and datetime.datetime.fromisoformat(h["at"].rstrip("Z")) >= start]
     nice = ", ".join(f"{(s + datetime.timedelta(hours=4)):%H:%M}" for s in slots)
     if len(today) >= len(passed):
-        if map_due(now, start, hist, times):
+        if False and map_due(now, start, hist, times):  # 16.12: карта выключена — медиана 159 просмотров
             return True, "ролик-карта (сверх основных)", random.randint(0, MAX_SLEEP), "map"
         return False, f"сегодня {len(today)} из {per_day}; план по Баку ≈ {nice}", 0
     if times and (now - max(times)).total_seconds() < MIN_GAP * 60:

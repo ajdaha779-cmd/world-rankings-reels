@@ -61,7 +61,17 @@ def main():
             print(f"веса форматов по статистике: {weights}")
         requests_q.collect(conf, history, queue)
 
-    kind = pick_kind(n, weights, [h.get("kind") for h in history[-2:]], rng)
+    # 16.12, пользователь: «не делай то, что плохо работает» — последние 60: рейтинги 281, карты 159, дуэли 185, гонки 161
+    kind = "ranking"
+    # хит-темы почти исчерпаны по регионам → хит в том же регионе можно повторить через 3 недели (аудитория в основном новая)
+    from formats import IG_TOPICS
+    old = datetime.datetime.utcnow() - datetime.timedelta(days=21)
+    last = {}
+    for h in history:
+        if h.get("at") and h.get("key"):
+            last[h["key"]] = max(last.get(h["key"], ""), h["at"])
+    again = {k for k, at in last.items() if k.split(":")[0] in IG_TOPICS and at < old.isoformat()}
+    used -= again
     item, req = None, None
     cup = tournament.load()
     if False and conf and args.mode != "map":  # 16.11: турнир выключен — ~150 просмотров, 1 голос за матч; турнир: итоги голосования под прошлым матчем и, если пора, следующий матч — вне очереди
@@ -102,7 +112,7 @@ def main():
             print(f"дуэль по заказу зрителей ({req['votes']} голосов)")
     if kind in ("duel", "twist") and not item:  # 23.11: обычные дуэли в Instagram — 0 из 15 ≥500; только по заказу
         kind = "ranking" if rng.random() < 0.7 else "race"
-    if not item and args.mode != "map" and n % 3 == 0:  # 23.11: каждый 3-й — разведка новой темы
+    if not item and args.mode != "map" and n % 6 == 0:  # 23.11: разведка новой темы; 16.12 — реже: каждый 6-й
         from formats import test_item
         item = test_item(used, rng)
         if item:

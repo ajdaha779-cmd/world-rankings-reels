@@ -32,6 +32,27 @@ PAIRS = [("IN", "CN"), ("ID", "MY"), ("KR", "JP"), ("PH", "VN"), ("ID", "PH"), (
          # 20.11: на YouTube h2h с большими странами — 721–1 214 просмотров (USA–China, Russia–China, India–China)
          ("IN", "JP"), ("JP", "RU"), ("CN", "DE"), ("IN", "BR"), ("IN", "GB"), ("CN", "GB"), ("US", "RU"), ("CN", "ID"),
          ("IN", "DE"), ("IN", "FR"), ("CN", "FR"), ("CN", "IT"), ("IN", "IT"), ("KR", "RU"), ("ID", "RU"), ("BR", "RU")]
+# 16.12: +140 пар — перебор 60 стран, только один обгон ≥15 лет от начала данных (формат «X was bigger than Y until …»
+# — медиана 521 против 30–139 у остальных); без войн (requests_q.BLOCKED, CONFLICTS), без UA, сначала пары известных стран
+PAIRS += [("SA", "PL"), ("NG", "VN"), ("JP", "ES"), ("EG", "PH"), ("JP", "MX"), ("DE", "TR"), ("CA", "PL"), ("BR",
+          "NG"), ("AE", "IR"), ("IN", "PH"), ("KR", "CA"), ("DE", "IR"), ("GB", "KR"), ("CN", "IR"), ("CN", "TH"),
+          ("MX", "IR"), ("DE", "KR"), ("BR", "PK"), ("MX", "TH"), ("MX", "PL"), ("DE", "VN"), ("MX", "TR"), ("DE",
+          "EG"), ("RU", "NG"), ("EG", "VN"), ("AU", "SA"), ("FR", "CA"), ("US", "KR"), ("AR", "PL"), ("DE", "PH"),
+          ("CN", "EG"), ("US", "AE"), ("JP", "NG"), ("CN", "PH"), ("SA", "KZ"), ("RU", "PK"), ("CN", "NG"), ("FR",
+          "TH"), ("GB", "TH"), ("FR", "TR"), ("IT", "TH"), ("MX", "SA"), ("GB", "TR"), ("RU", "SA"), ("IT", "TR"),
+          ("RU", "VN"), ("RU", "TH"), ("GB", "IR"), ("GB", "EG"), ("FR", "IR"), ("FR", "EG"), ("IT", "IR"), ("IT",
+          "EG"), ("KR", "IR"), ("KR", "AR"), ("GB", "PH"), ("FR", "PH"), ("DE", "MX"), ("IT", "PH"), ("TR", "EG"),
+          ("FR", "IT"), ("IT", "VN"), ("GB", "VN"), ("FR", "VN"), ("BR", "KR"), ("DE", "NG"), ("KR", "TR"), ("RU",
+          "AE"), ("DE", "PK"), ("BR", "SA"), ("ES", "IR"), ("BR", "JP"), ("BR", "TR"), ("BR", "TH"), ("UZ", "PL"),
+          ("SA", "MY"), ("IR", "UZ"), ("IR", "RO"), ("IR", "CZ"), ("PL", "GR"), ("NG", "RO"), ("MX", "ET"), ("AR",
+          "IQ"), ("AE", "SE"), ("AE", "PT"), ("AE", "CZ"), ("TR", "PE"), ("DE", "CL"), ("AE", "AZ"), ("PL", "MA"),
+          ("JP", "ET"), ("CA", "PT"), ("AR", "PE"), ("AR", "DZ"), ("AE", "HU"), ("CA", "BE"), ("MX", "MA"), ("KZ",
+          "RO"), ("KR", "KE"), ("IT", "ZA"), ("CN", "MY"), ("PH", "ET"), ("AE", "AT"), ("VN", "GR"), ("VN", "DZ"),
+          ("ES", "KE"), ("CN", "CO"), ("AE", "CH"), ("PT", "VN"), ("ES", "CO"), ("CN", "ZA"), ("BD", "EG"), ("VN",
+          "CZ"), ("TR", "MY"), ("MX", "PE"), ("KR", "IE"), ("CN", "PE"), ("CA", "IQ"), ("BD", "PH"), ("AE", "ZA"),
+          ("VN", "RO"), ("PK", "GR"), ("EG", "GR"), ("CN", "DZ"), ("ID", "MA"), ("VN", "NZ"), ("KZ", "HU"), ("ID",
+          "CH"), ("DE", "SG"), ("AR", "KE"), ("AE", "GR"), ("ID", "SE"), ("EG", "ET"), ("AE", "SG"), ("VN", "ET"),
+          ("US", "QA"), ("PL", "KE"), ("KZ", "ZA"), ("CN", "MA"), ("AU", "RO")]
 
 
 def series(a, b, ind):

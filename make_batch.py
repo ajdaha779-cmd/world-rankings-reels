@@ -82,9 +82,9 @@ def main():
         kind = None
         if args.daily:  # 20.11: формат — по статистике YouTube (h2h/гонки ×1.3–1.4, дуэли ×0.95), не по кругу
             import hits
-            kw = {"race": max(hits.kind("race"), hits.kind("h2h")) ** 3, "ranking": hits.kind("ranking") ** 3,
-                  "duel": hits.kind("duel") ** 3}
-            kind = rng.choices(list(kw), weights=list(kw.values()))[0]
+            # 16.12, пользователь: «не делай то, что плохо работает». Последние 30: «X was bigger than Y until …» —
+            # медиана 521, гонки 76, рейтинги 30, дуэли 44–139 → на YouTube только h2h (гонки — запас, если пары кончатся)
+            kind = "race"
         item = None
         if keys:
             from formats import item_by_key
