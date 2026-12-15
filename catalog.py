@@ -67,6 +67,7 @@ FMT = {
     "years": lambda v: f"{v:.1f} yrs",
     "dec2": lambda v: f"{v:.2f}",
     "dec1": lambda v: f"{v:.1f}",
+    "int": lambda v: f"{v:,.0f}",  # 16.12: «993», а не «993.0»
     "people": lambda v: _compact(v),
     "signed": lambda v: ("+" if v > 0 else "") + _compact(v),
     "density": lambda v: f"{v:,.0f}/km²",
@@ -223,7 +224,7 @@ _MORE += [
 _MORE += [
     ("drinkers", "SH.ALC.PCAP.LI", "desc", ("HEAVIEST", "DRINKERS"), "Alcohol per adult (litres a year)", "dec1",
      "Which countries drink the most alcohol {g}?", "alcohol health"),
-    ("birthrisk", "SH.STA.MMRT", "desc", ("MOST DANGEROUS", "TO GIVE BIRTH"), "Mothers dying per 100,000 births", "dec1",
+    ("birthrisk", "SH.STA.MMRT", "desc", ("MOST DANGEROUS", "TO GIVE BIRTH"), "Mothers dying per 100,000 births", "int",
      "Where is giving birth the most dangerous {g}?", "women health mothers"),
     ("childbrides", "SP.M18.2024.FE.ZS", "desc", ("CHILD", "BRIDES"), "Women married before 18 (%)", "pct",
      "Where are girls married before 18 {g}?", "women girls marriage"),

@@ -83,7 +83,7 @@ def ranking_fact(t, g, rows):
         return None
     avg = sum(members) / len(members)
     gname = GROUPS[g][0].replace("the ", "").replace(" countries", "")
-    if t["fmt"] in ("money", "people", "density", "tonnes", "dec1", "dec2"):
+    if t["fmt"] in ("money", "people", "density", "tonnes", "dec1", "dec2", "int"):
         k = top / avg if t["order"] == "desc" else avg / top
         if k >= 1.3:
             return f"{k:.1f}× {'higher' if t['order'] == 'desc' else 'lower'} than the {gname} average"
