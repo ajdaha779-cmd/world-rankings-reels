@@ -112,7 +112,7 @@ def main():
             print(f"дуэль по заказу зрителей ({req['votes']} голосов)")
     if kind in ("duel", "twist") and not item:  # 23.11: обычные дуэли в Instagram — 0 из 15 ≥500; только по заказу
         kind = "ranking" if rng.random() < 0.7 else "race"
-    if not item and args.mode != "map" and n % 6 == 0:  # 23.11: разведка новой темы; 16.12 — реже: каждый 6-й
+    if not item and args.mode != "map" and n % 3 == 0:  # 23.11: разведка новой темы (16.12: пользователь «пробуй ещё всякие темы» — снова каждый 3-й)
         from formats import test_item
         item = test_item(used, rng)
         if item:

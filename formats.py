@@ -19,7 +19,7 @@ IG_TOPICS = {"womendanger", "womensafe", "moveout", "pop", "safe"}  # 16.12: м�
 
 # 23.11: «разведка» — каждый 3-й ролик Instagram пробует новую тему с той же механикой; набрала заметно больше среднего
 # (hits ≥ 1.4) — становится постоянной, нет — больше не выходит. Чтобы к концу хайпа «опасных» был следующий хит.
-TEST_TOPICS = ["womendanger", "womensafe", "smokers", "youthjobs", "inflation", "movein", "moveout"]
+TEST_TOPICS = ["drinkers", "birthrisk", "childbrides", "womenpower", "migrants", "remit", "mengap", "dirtyair"]  # 16.12
 TEST_GROUPS = ["europe", "asia", "mideast", "world"]
 TEST_MODE = [False]
 

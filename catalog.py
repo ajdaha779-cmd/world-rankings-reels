@@ -218,6 +218,26 @@ _MORE += [
     ("youthjobs", "SL.UEM.1524.ZS", "desc", ("NO JOBS", "FOR YOUNG PEOPLE"), "Youth unemployment (%)", "pct",
      "Where can't young people find a job {g}?", "jobs youth economy"),
 ]
+# 16.12, пользователь: «пробуй ещё всякие темы, изучай другие каналы». Та же механика, что у хитов (опасность, женщины,
+# миграция) + темы, которые набирают у похожих каналов; только свежие данные World Bank (проверено 16.12)
+_MORE += [
+    ("drinkers", "SH.ALC.PCAP.LI", "desc", ("HEAVIEST", "DRINKERS"), "Alcohol per adult (litres a year)", "dec1",
+     "Which countries drink the most alcohol {g}?", "alcohol health"),
+    ("birthrisk", "SH.STA.MMRT", "desc", ("MOST DANGEROUS", "TO GIVE BIRTH"), "Mothers dying per 100,000 births", "dec1",
+     "Where is giving birth the most dangerous {g}?", "women health mothers"),
+    ("childbrides", "SP.M18.2024.FE.ZS", "desc", ("CHILD", "BRIDES"), "Women married before 18 (%)", "pct",
+     "Where are girls married before 18 {g}?", "women girls marriage"),
+    ("womenpower", "SG.GEN.PARL.ZS", "desc", ("WHERE WOMEN", "HOLD POWER"), "Women in parliament (%)", "pct",
+     "Where do women hold the most power {g}?", "women politics"),
+    ("migrants", "SM.POP.TOTL.ZS", "desc", ("MOST", "IMMIGRANTS"), "Immigrants (% of population)", "pct",
+     "Which countries have the most immigrants {g}?", "immigration migrants"),
+    ("remit", "BX.TRF.PWKR.DT.GD.ZS", "desc", ("LIVING ON MONEY", "FROM ABROAD"), "Money sent home by migrants (% of GDP)",
+     "pct", "Which countries live on money sent from abroad {g}?", "migrants money economy"),
+    ("mengap", "GAP.LE.FM", "desc", ("MEN DIE", "YEARS EARLIER"), "Women outlive men by", "years",
+     "Where do men die the earliest compared to women {g}?", "men women health lifeexpectancy"),
+    ("dirtyair", "EN.ATM.PM25.MC.M3", "desc", ("DIRTIEST", "AIR"), "Air pollution, PM2.5 (µg/m³)", "dec1",
+     "Which countries have the dirtiest air {g}?", "air pollution health"),
+]
 TOPICS += [dict(zip(("id", "ind", "order", "hook", "sub", "fmt", "question", "tags"), t)) for t in _MORE]
 RACE_TOPICS += [dict(zip(("id", "ind", "hook", "sub", "fmt", "question", "tags"), t)) for t in [
     ("army", "MS.MIL.XPND.CD", ("BIGGEST", "MILITARY BUDGETS"), "Military spending (USD)", "money",

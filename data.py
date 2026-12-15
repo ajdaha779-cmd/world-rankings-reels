@@ -12,6 +12,9 @@ OFFLINE = set()  # 06.12: показатели, которые не скачал
 
 def indicator(ind):
     """{iso2: (value, year)} — последнее непустое значение по каждой стране."""
+    if ind == "GAP.LE.FM":  # 16.12: на сколько лет женщины живут дольше мужчин (World Bank: LE00.FE − LE00.MA)
+        f, m = indicator("SP.DYN.LE00.FE.IN"), indicator("SP.DYN.LE00.MA.IN")
+        return {c: (f[c][0] - m[c][0], min(f[c][1], m[c][1])) for c in f if c in m}
     path = os.path.join(CACHE, f"{ind}.json")
     if ind in OFFLINE and not os.path.exists(path):
         return {}
@@ -25,6 +28,8 @@ def indicator(ind):
                 break
             except Exception:
                 time.sleep(15 * (attempt + 1))
+        if raw is not None and (len(raw) < 2 or not isinstance(raw[1], list)):
+            raw = [{}, []]  # 16.12: World Bank ответил ошибкой («indicator not found») — тема просто пустая
         if raw is not None:
             json.dump(raw, open(path, "w"))
         elif not os.path.exists(path):  # нет сети и нет старого кэша
@@ -42,7 +47,8 @@ def indicator(ind):
     return out
 
 
-SMALL_NOISY = {"danger", "safe", "womendanger", "womensafe"}
+SMALL_NOISY = {"danger", "safe", "womendanger", "womensafe",  # 16.12: + новые темы — без Монако/Андорры наверху
+               "drinkers", "birthrisk", "childbrides", "womenpower", "migrants", "remit", "mengap", "dirtyair"}
 
 
 def ranking(topic, group, top_n=15, min_n=8):
