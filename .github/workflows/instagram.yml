@@ -28,7 +28,7 @@ concurrency:
 jobs:
   post:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 55  # 16.12: случайная пауза + рендер не влезали в 30 мин (15.12 ролик вышел, а запись в историю не успела)
     steps:
       - uses: actions/checkout@v4
         with:
