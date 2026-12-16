@@ -2,7 +2,8 @@
  "season": "2026-W51",
  "points": {
   "CZ": 1,
-  "RW": 1
+  "RW": 1,
+  "MA": 1
  },
  "fans": {
   "CZ": {
@@ -10,11 +11,15 @@
   },
   "RW": {
    "ronaldosfan001": 1
+  },
+  "MA": {
+   "redouane__e": 1
   }
  },
  "counted": [
   "18183321337447284:account__deleted_24356:CZ",
-  "18021843824812772:ronaldosfan001:RW"
+  "18021843824812772:ronaldosfan001:RW",
+  "18103514228202567:redouane__e:MA"
  ],
  "recent": [
   [
@@ -24,6 +29,10 @@
   [
    "ronaldosfan001",
    "RW"
+  ],
+  [
+   "redouane__e",
+   "MA"
   ]
  ],
  "past": [
@@ -805,6 +814,16 @@
    ],
    "cids": {
     "khawari07": "17983283756964783"
+   }
+  },
+  "MA": {
+   "by": "redouane__e",
+   "at": "2026-12-15",
+   "fans": [
+    "redouane__e"
+   ],
+   "cids": {
+    "redouane__e": "18062334911568340"
    }
   }
  },
