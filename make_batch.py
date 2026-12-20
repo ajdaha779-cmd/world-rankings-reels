@@ -36,6 +36,15 @@ def slots(count, start_date):
     return out
 
 
+
+def _recent_countries(titles, n=2):
+    """Страны из флагов-эмодзи в названиях последних n роликов (🇨🇳 → CN)."""
+    out = set()
+    for t in titles[-n:]:
+        cps = [ord(ch) - 0x1F1E6 for ch in t if 0x1F1E6 <= ord(ch) <= 0x1F1FF]
+        out |= {chr(65 + a) + chr(65 + b) for a, b in zip(cps[::2], cps[1::2])}
+    return out
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--count", type=int, default=21)
@@ -77,6 +86,11 @@ def main():
     folder = os.path.join(OUTBOX, f"{today:%Y-%m-%d}")
     os.makedirs(folder, exist_ok=True)
     plan, meta, recent = [], [], []
+    # 20.12: страна не повторяется 3 ролика подряд (было: 5 из 8 — «X was richer than China until …», Марокко — 133)
+    try:
+        recent_cc = [v["title"] for v in json.load(open(os.path.join(BASE, "data", "youtube_stats.json")))[-2:]]
+    except (OSError, ValueError, KeyError):
+        recent_cc = []
     now = datetime.datetime.now(AUDIENCE) + datetime.timedelta(minutes=40)
     for i, when in enumerate(w for w in slots(args.count, start) if w > now):  # прошедшие слоты дня — пропуск
         kind = None
@@ -104,7 +118,8 @@ def main():
                     if not data.OFFLINE:  # 06.12: при сбое World Bank заказ не списываем — сделаем в другой день
                         yt_requests.mark(req, None, None)
                     req = None
-        item = item or next_item(i, used, rng, avoid=recent[-2:], kind=kind)
+        item = item or next_item(i, used, rng, avoid=recent[-2:] + [f"cc:{c}" for c in _recent_countries(recent_cc)],
+                                 kind=kind)
         if not item:
             notify("Темы закончились — нужно добавить новые в catalog.py")
             break
@@ -114,6 +129,7 @@ def main():
         print(f"[{i + 1}/{args.count}] {item['kind']:7s} {fname}  {time.time() - t0:.0f}s", flush=True)
         used.add(item["key"])
         recent.append(item["topic"])
+        recent_cc.append(item["title"])
         json.dump(sorted(used), open(USED, "w"), ensure_ascii=False, indent=0)
         loc = when.astimezone(LOCAL)
         if args.upload:

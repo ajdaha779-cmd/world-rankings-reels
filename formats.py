@@ -143,7 +143,7 @@ def _then(first, later):
         i += 1
 
 
-def _h2h_items(used, rng, pairs=None):
+def _h2h_items(used, rng, pairs=None, avoid_cc=()):
     """«X vs Y, годы» — две страны по годам с самым острым сравнением (16.11; на YouTube такие — лучшие)."""
     import h2h
     pairs_given = pairs is not None
@@ -155,7 +155,7 @@ def _h2h_items(used, rng, pairs=None):
     pairs.sort(key=lambda p: (f"duel:{'-'.join(sorted(p))}" in used, -((p[0] in hot) + (p[1] in hot))))
     for a, b in _then(pairs, later):
         key = f"h2h:{'-'.join(sorted((a, b)))}"
-        if key in used:
+        if key in used or (not pairs_given and (a in avoid_cc or b in avoid_cc)):
             continue
         best = h2h.best_stat(a, b)
         if not best:
@@ -188,7 +188,7 @@ def _race_items(used, rng, avoid):
     # 20.11: в Instagram h2h слабые (154–160 просм., 4 шт.) — 25%; на YouTube оставляем 60%
     # 18.12: на YouTube «не повторять тему двух прошлых» к h2h не применяем — иначе 2-й и 3-й ролик дня уходили в дуэли
     if (YOUTUBE or "h2h" not in avoid) and rng.random() < (1.0 if YOUTUBE else 0):  # 16.12: на YouTube — всегда h2h  # 23.11: в Instagram h2h 0 из 3 ≥500 — выкл  # 16.11: «X vs Y по годам»
-        yield from _h2h_items(used, rng)
+        yield from _h2h_items(used, rng, avoid_cc={x[3:] for x in avoid if x.startswith("cc:")})
     from race import render_race
     # сильные темы и крупные регионы выпадают чаще (взвешенная случайная сортировка)
     combos = sorted(((t, g) for t in RACE_TOPICS for g in RACE_GROUPS),
