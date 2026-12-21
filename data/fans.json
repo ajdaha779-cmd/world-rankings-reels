@@ -1,40 +1,9 @@
 {
- "season": "2026-W51",
- "points": {
-  "CZ": 1,
-  "RW": 1,
-  "MA": 1
- },
- "fans": {
-  "CZ": {
-   "account__deleted_24356": 1
-  },
-  "RW": {
-   "ronaldosfan001": 1
-  },
-  "MA": {
-   "redouane__e": 1
-  }
- },
- "counted": [
-  "18183321337447284:account__deleted_24356:CZ",
-  "18021843824812772:ronaldosfan001:RW",
-  "18103514228202567:redouane__e:MA"
- ],
- "recent": [
-  [
-   "account__deleted_24356",
-   "CZ"
-  ],
-  [
-   "ronaldosfan001",
-   "RW"
-  ],
-  [
-   "redouane__e",
-   "MA"
-  ]
- ],
+ "season": "2026-W52",
+ "points": {},
+ "fans": {},
+ "counted": [],
+ "recent": [],
  "past": [
   {
    "season": "2026-W46",
@@ -60,6 +29,11 @@
    "season": "2026-W50",
    "code": "MY",
    "points": 3
+  },
+  {
+   "season": "2026-W51",
+   "code": "CZ",
+   "points": 1
   }
  ],
  "lit": {
