@@ -175,7 +175,9 @@ def _h2h_items(used, rng, pairs=None, avoid_cc=()):
         head = h2h.title_for(a, b, ind, what, (years, va, vb, flips))
         na, nb = COUNTRIES[a], COUNTRIES[b]
         tags = _tags(f"{na.replace(' ', '').lower()} {nb.replace(' ', '').lower()} versus history")
-        ask = "Which 2 countries should race next? Comment 2 flags 👇"
+        # 22.12: подписчиков 25 на 71 тыс. просмотров → прямой призыв подписаться + «твоя пара будет следующей»
+        ask = ("Comment 2 countries — your battle could be next 👇\n"
+               "🔔 Subscribe: a new country battle every day")
         yield dict(kind="race", key=key, topic="h2h", slug=f"h2h_{a.lower()}_{b.lower()}", title=head,
                    description=f"{label}: {na} vs {nb}, every year {years[0]}–{years[-1]}.\nSource: World Bank Open Data.\n\n{ask}\n\n{tags}",
                    short=f"{head} {ask}\n\n{tags}",
