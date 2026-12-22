@@ -87,8 +87,9 @@ def main():
     os.makedirs(folder, exist_ok=True)
     plan, meta, recent = [], [], []
     # 20.12: страна не повторяется 3 ролика подряд (было: 5 из 8 — «X was richer than China until …», Марокко — 133)
+    # 22.12: всё равно Китай в 5 из 11 (с Китаем 280–426, без — 800–1000) → страна не чаще 1 раза за 6 роликов (2 дня)
     try:
-        recent_cc = [v["title"] for v in json.load(open(os.path.join(BASE, "data", "youtube_stats.json")))[-2:]]
+        recent_cc = [v["title"] for v in json.load(open(os.path.join(BASE, "data", "youtube_stats.json")))[-5:]]
     except (OSError, ValueError, KeyError):
         recent_cc = []
     now = datetime.datetime.now(AUDIENCE) + datetime.timedelta(minutes=40)
@@ -118,7 +119,7 @@ def main():
                     if not data.OFFLINE:  # 06.12: при сбое World Bank заказ не списываем — сделаем в другой день
                         yt_requests.mark(req, None, None)
                     req = None
-        item = item or next_item(i, used, rng, avoid=recent[-2:] + [f"cc:{c}" for c in _recent_countries(recent_cc)],
+        item = item or next_item(i, used, rng, avoid=recent[-2:] + [f"cc:{c}" for c in _recent_countries(recent_cc, 5)],
                                  kind=kind)
         if not item:
             notify("Темы закончились — нужно добавить новые в catalog.py")
