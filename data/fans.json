@@ -821,6 +821,16 @@
    "cids": {
     "stormchaser_kaspar16": "17942227269123653"
    }
+  },
+  "LT": {
+   "by": "is_lithuania_mentioned",
+   "at": "2026-12-11",
+   "fans": [
+    "is_lithuania_mentioned"
+   ],
+   "cids": {
+    "is_lithuania_mentioned": "18132412282856354"
+   }
   }
  },
  "lit_shown": [
