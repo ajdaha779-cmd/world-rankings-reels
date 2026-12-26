@@ -127,7 +127,7 @@ def render_h2h(a, b, years, va, vb, flips, label, fmt_id, accent, out_path, seed
     race_end = t0 + (ny - 1) * per_year
     final_t = race_end + 0.5
     card_end = final_t + 2.6
-    dur = card_end + 3.8  # 22.12: +0.8 с под призыв подписаться
+    dur = card_end + 3.0  # 26.12: +0.8 с (22.12) вернул — подписки выросли, но просмотры −35%; кнопка осталась
     flip_t = [t0 + years.index(y) * per_year for y in flips]
     global LAST
     LAST = {"dur": dur, "moments": [(0, "титул + хук"), (t0, "годы пошли"), ((t0 + race_end) / 2, "середина"),
@@ -209,7 +209,7 @@ def render_h2h(a, b, years, va, vb, flips, label, fmt_id, accent, out_path, seed
             text(d, (W // 2, cy + 75), "Comment 2 flags 👇".replace(" 👇", ""), font(44, False),
                  fill=mix_color(accent, (0, 0, 0), 0.25))
             # 22.12: подписка — красная кнопка над карточкой (было мелким серым «Follow for daily battles»)
-            sp = ease_back((t - card_end - 0.9) / 0.4) if t > card_end + 0.9 else 0
+            sp = ease_back((t - card_end - 0.6) / 0.4) if t > card_end + 0.6 else 0
             if sp > 0:
                 bw, bh2 = int(560 * sp), int(110 * sp)
                 by = cy - 290
@@ -223,7 +223,7 @@ def render_h2h(a, b, years, va, vb, flips, label, fmt_id, accent, out_path, seed
     first = names[0] if va[0] > vb[0] else names[1]
     plan = [(0.15, f"{names[0]} versus {names[1]}. In {years[0]}, {first} was ahead. Watch what happens."),
             (final_t + 0.05, f"In {years[-1]}, {names[win]} wins!"),
-            (card_end + 0.5, "Comment two countries, and subscribe for a new battle every day!")]
+            (card_end + 0.5, "Comment two countries, and subscribe!")]
     if flips:
         plan.insert(1, (flip_t[0] + 0.05, f"{years[years.index(flips[0])]}! The lead changes!"))
     voice = tts.lines(plan, seed)
