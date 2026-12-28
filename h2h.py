@@ -55,6 +55,52 @@ PAIRS += [("SA", "PL"), ("NG", "VN"), ("JP", "ES"), ("EG", "PH"), ("JP", "MX"), 
           ("US", "QA"), ("PL", "KE"), ("KZ", "ZA"), ("CN", "MA"), ("AU", "RO")]
 
 
+# 29.12: сильные пары кончились (остались Кения–Эфиопия, Перу–Китай: 98–113 просм.) → вторые ролики для известных пар
+# по ДРУГОМУ показателю: ровно один обгон ≥15 лет от начала данных; рождаемость и доля горожан — новые показатели.
+# В best_stat их не добавляю, чтобы не менять выбор для обычных пар.
+EXTRA_STATS = {"SP.DYN.TFRT.IN": ("more babies per woman", "Births per woman", "dec2"),
+               "SP.URB.TOTL.IN.ZS": ("more city dwellers", "Urban population (%)", "pct")}
+PAST.update({"SP.DYN.TFRT.IN": "having more babies", "SP.URB.TOTL.IN.ZS": "more urban"})
+QUESTION.update({"SP.DYN.TFRT.IN": "who has more babies?", "SP.URB.TOTL.IN.ZS": "who is more urban?"})
+PAIRS_X = [("CN", "RU", "SP.DYN.LE00.IN"), ("CN", "JP", "SP.DYN.TFRT.IN"), ("CN", "DE", "SP.DYN.TFRT.IN"),
+            ("CN", "FR", "SP.DYN.TFRT.IN"), ("CN", "IT", "SP.DYN.TFRT.IN"), ("FR", "IT", "SP.POP.TOTL"),
+            ("RU", "BR", "SP.DYN.LE00.IN"), ("BR", "KR", "NY.GDP.PCAP.CD"), ("US", "KR", "SP.DYN.TFRT.IN"),
+            ("DE", "MX", "SP.POP.TOTL"), ("CN", "ES", "SP.DYN.TFRT.IN"), ("DE", "KR", "SP.DYN.LE00.IN"),
+            ("DE", "TR", "SP.POP.TOTL"), ("FR", "CA", "SP.DYN.LE00.IN"), ("GB", "KR", "SP.DYN.LE00.IN"),
+            ("GB", "TR", "SP.POP.TOTL"), ("RU", "TR", "SP.DYN.LE00.IN"), ("US", "TR", "SP.DYN.TFRT.IN"),
+            ("DE", "CA", "SP.DYN.TFRT.IN"), ("FR", "TR", "SP.POP.TOTL"), ("IN", "MX", "SP.DYN.TFRT.IN"),
+            ("IT", "CA", "SP.DYN.LE00.IN"), ("JP", "DE", "SP.URB.TOTL.IN.ZS"), ("US", "BR", "SP.URB.TOTL.IN.ZS"),
+            ("DE", "KR", "SP.DYN.TFRT.IN"), ("IT", "TR", "SP.POP.TOTL"), ("JP", "GB", "SP.URB.TOTL.IN.ZS"),
+            ("KR", "TR", "NY.GDP.MKTP.CD"), ("KR", "TR", "NY.GDP.PCAP.CD"), ("DE", "IR", "SP.POP.TOTL"),
+            ("GB", "KR", "SP.DYN.TFRT.IN"), ("KR", "ES", "SP.POP.TOTL"), ("US", "KR", "SP.URB.TOTL.IN.ZS"),
+            ("CA", "KR", "SP.DYN.LE00.IN"), ("DE", "EG", "SP.POP.TOTL"), ("GB", "IR", "SP.POP.TOTL"),
+            ("RU", "BR", "SP.URB.TOTL.IN.ZS"), ("RU", "IR", "SP.DYN.LE00.IN"), ("US", "ES", "SP.URB.TOTL.IN.ZS"),
+            ("DE", "PK", "SP.POP.TOTL"), ("FR", "IR", "SP.POP.TOTL"), ("GB", "EG", "SP.POP.TOTL"),
+            ("IN", "ID", "SP.DYN.TFRT.IN"), ("IT", "KR", "SP.DYN.TFRT.IN"), ("BR", "TR", "SP.DYN.LE00.IN"),
+            ("DE", "BR", "SP.URB.TOTL.IN.ZS"), ("DE", "NG", "SP.POP.TOTL"), ("FR", "EG", "SP.POP.TOTL"),
+            ("GB", "TR", "SP.DYN.TFRT.IN"), ("IN", "IR", "SP.DYN.TFRT.IN"), ("IT", "IR", "SP.POP.TOTL"),
+            ("KR", "IR", "NY.GDP.MKTP.CD"), ("KR", "IR", "NY.GDP.PCAP.CD"), ("RU", "KR", "SP.URB.TOTL.IN.ZS"),
+            ("US", "TR", "SP.URB.TOTL.IN.ZS"), ("BR", "SA", "SP.DYN.LE00.IN"), ("DE", "CA", "SP.URB.TOTL.IN.ZS"),
+            ("FR", "TR", "SP.DYN.TFRT.IN"), ("GB", "BR", "SP.URB.TOTL.IN.ZS"), ("IT", "EG", "SP.POP.TOTL"),
+            ("US", "SA", "SP.URB.TOTL.IN.ZS"), ("FR", "BR", "SP.URB.TOTL.IN.ZS"), ("RU", "AR", "SP.DYN.LE00.IN"),
+            ("RU", "MX", "SP.URB.TOTL.IN.ZS"), ("BR", "PK", "SP.POP.TOTL"), ("BR", "TR", "SP.DYN.TFRT.IN"),
+            ("CN", "AR", "SP.DYN.TFRT.IN"), ("IT", "BR", "SP.URB.TOTL.IN.ZS"), ("KR", "ES", "SP.DYN.TFRT.IN"),
+            ("KR", "IR", "SP.POP.TOTL"), ("RU", "TR", "SP.URB.TOTL.IN.ZS"), ("BR", "NG", "SP.POP.TOTL"),
+            ("ES", "IR", "SP.POP.TOTL"), ("FR", "KR", "SP.URB.TOTL.IN.ZS"), ("KR", "AR", "NY.GDP.MKTP.CD"),
+            ("KR", "AR", "NY.GDP.PCAP.CD"), ("MX", "TR", "SP.DYN.LE00.IN"), ("RU", "SA", "SP.URB.TOTL.IN.ZS"),
+            ("BR", "CA", "SP.URB.TOTL.IN.ZS"), ("DE", "TR", "SP.URB.TOTL.IN.ZS"), ("IN", "ID", "SP.URB.TOTL.IN.ZS"),
+            ("IT", "KR", "SP.URB.TOTL.IN.ZS"), ("JP", "NL", "SP.DYN.LE00.IN"), ("MX", "SA", "SP.DYN.LE00.IN"),
+            ("SA", "AU", "SP.POP.TOTL")]
+
+
+def stat_info(ind):
+    """(what, label, fmt) для любого показателя h2h."""
+    for i, what, label, fmt in STATS:
+        if i == ind:
+            return what, label, fmt
+    return EXTRA_STATS[ind]
+
+
 def series(a, b, ind):
     """(годы, va, vb, годы смены лидера) — только годы, где есть данные у обеих стран."""
     from data import history
@@ -113,6 +159,10 @@ def gap_text(label, hi, lo):
     """Подпись разрыва на финальной карточке: «+0.4 years longer life», «12% richer per person», «3.4× more people»."""
     if label.startswith("Life expectancy"):
         return f"+{hi - lo:.1f} years longer life"
+    if label.startswith("Births per woman"):
+        return f"+{hi - lo:.2f} babies per woman"
+    if label.startswith("Urban population"):
+        return f"+{hi - lo:.0f} points more urban"
     r = hi / max(lo, 1e-9)
     if r < 1.5:
         return f"{(r - 1) * 100:.0f}% {GAP.get(label, 'ahead')}"

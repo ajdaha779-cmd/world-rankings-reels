@@ -186,11 +186,61 @@ def _h2h_items(used, rng, pairs=None, avoid_cc=()):
                                                            seed=seed, what=what))
 
 
+def _alternate(g1, g2, rng):
+    """По очереди из двух генераторов (кто первым — случайно), пока оба не кончатся."""
+    gens = [g1, g2] if rng.random() < 0.5 else [g2, g1]
+    while gens:
+        for g in list(gens):
+            try:
+                yield next(g)
+            except StopIteration:
+                gens.remove(g)
+
+
+def _h2h_extra(used, rng, avoid_cc=()):
+    """29.12: второй ролик для известной пары по другому показателю (h2h.PAIRS_X), только «X was … until YEAR»."""
+    import h2h
+    items = list(h2h.PAIRS_X)
+    for i in range(0, len(items), 10):  # порядок по известности, внутри десятка — случайно
+        part = items[i:i + 10]
+        rng.shuffle(part)
+        items[i:i + 10] = part
+    for a, b, ind in items:
+        key = f"h2h:{'-'.join(sorted((a, b)))}:{ind}"
+        if key in used or a in avoid_cc or b in avoid_cc:
+            continue
+        s = h2h.series(a, b, ind)
+        if not s or len(s[3]) != 1:
+            used.add(key)
+            continue
+        what, label, fmt_id = h2h.stat_info(ind)
+        years, va, vb, flips = s
+        if rng.random() < 0.5:
+            a, b, va, vb = b, a, vb, va
+        s = (years, va, vb, flips)
+        head = h2h.title_for(a, b, ind, what, s)
+        na, nb = COUNTRIES[a], COUNTRIES[b]
+        tags = _tags(f"{na.replace(' ', '').lower()} {nb.replace(' ', '').lower()} versus history")
+        ask = ("Comment 2 countries — your battle could be next 👇\n"
+               "🔔 Subscribe: a new country battle every day")
+        yield dict(kind="race", key=key, topic="h2h", slug=f"h2h_{a.lower()}_{b.lower()}_{ind.split('.')[1].lower()}",
+                   title=head,
+                   description=f"{label}: {na} vs {nb}, every year {years[0]}–{years[-1]}.\nSource: World Bank Open Data.\n\n{ask}\n\n{tags}",
+                   short=f"{head} {ask}\n\n{tags}",
+                   render=lambda out, seed, accent, a=a, b=b, years=years, va=va, vb=vb, flips=flips, label=label,
+                   fmt_id=fmt_id, what=what: h2h.render_h2h(a, b, years, va, vb, flips, label, fmt_id, accent, out,
+                                                           seed=seed, what=what))
+
+
 def _race_items(used, rng, avoid):
     # 20.11: в Instagram h2h слабые (154–160 просм., 4 шт.) — 25%; на YouTube оставляем 60%
     # 18.12: на YouTube «не повторять тему двух прошлых» к h2h не применяем — иначе 2-й и 3-й ролик дня уходили в дуэли
     if (YOUTUBE or "h2h" not in avoid) and rng.random() < (1.0 if YOUTUBE else 0):  # 16.12: на YouTube — всегда h2h  # 23.11: в Instagram h2h 0 из 3 ≥500 — выкл  # 16.11: «X vs Y по годам»
-        yield from _h2h_items(used, rng, avoid_cc={x[3:] for x in avoid if x.startswith("cc:")})
+        cc = {x[3:] for x in avoid if x.startswith("cc:")}
+        if YOUTUBE:  # 29.12: известные пары с другим показателем — вперемешку с обычными
+            yield from _alternate(_h2h_extra(used, rng, cc), _h2h_items(used, rng, avoid_cc=cc), rng)
+        else:
+            yield from _h2h_items(used, rng, avoid_cc=cc)
     from race import render_race
     # сильные темы и крупные регионы выпадают чаще (взвешенная случайная сортировка)
     combos = sorted(((t, g) for t in RACE_TOPICS for g in RACE_GROUPS),
