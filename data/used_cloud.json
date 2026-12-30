@@ -121,7 +121,6 @@
 "pop:asia",
 "pop:europe",
 "pop:exussr",
-"pop:g20",
 "pop:mideast",
 "pop:world",
 "ppp:exussr",
@@ -185,6 +184,7 @@
 "womensafe:eu",
 "womensafe:exussr",
 "womensafe:g20",
+"womensafe:mideast",
 "womensafe:world",
 "youthjobs:asia",
 "youthjobs:mideast"
