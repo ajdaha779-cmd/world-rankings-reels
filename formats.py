@@ -416,6 +416,13 @@ SOURCES = {"ranking": _ranking_items, "race": _race_items, "duel": _duel_items}
 def request_item(a, b, used, by=None):
     """25.11: заказ зрителя YouTube «A vs B» — сначала «по годам» (лучший формат YouTube), иначе дуэль по раундам."""
     by = [u.lstrip("@") for u in (by or [])]
+    # 30.12: «Tuvalu vs India» (11 тыс. против 1,4 млрд) — 146 просм., «KZ vs Nauru» — 158: с крохотной страной
+    # сравнивать нечего → такой заказ пропускаем (make_batch его спишет)
+    from data import indicator
+    pop = indicator("SP.POP.TOTL")
+    if pop and min(pop.get(a, (0,))[0], pop.get(b, (0,))[0]) < 1e6:
+        print(f"заказ {a}-{b}: крохотная страна — пропуск", flush=True)
+        return None
     item = next(_h2h_items(set(used), random.Random(f"{a}{b}"), pairs=[(a, b)]), None)
     if item:
         credit = f"Requested by {' '.join('@' + u for u in by[:5])} 🙌\n" if by else ""
