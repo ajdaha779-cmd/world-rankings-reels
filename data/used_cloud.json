@@ -169,6 +169,7 @@
 "unequal:world",
 "women:g20",
 "womendanger:africa",
+"womendanger:americas",
 "womendanger:asia",
 "womendanger:eu",
 "womendanger:europe",
@@ -185,7 +186,6 @@
 "womensafe:exussr",
 "womensafe:g20",
 "womensafe:mideast",
-"womensafe:world",
 "youthjobs:asia",
 "youthjobs:mideast"
 ]
