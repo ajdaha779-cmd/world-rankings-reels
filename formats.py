@@ -206,6 +206,8 @@ def _h2h_extra(used, rng, avoid_cc=()):
         rng.shuffle(part)
         items[i:i + 10] = part
     for a, b, ind in items:
+        if ind == "SP.DYN.TFRT.IN":  # 01.01: рождаемость — 295 и 162 (население/богатство в те же дни 500–990) — выкл
+            continue
         key = f"h2h:{'-'.join(sorted((a, b)))}:{ind}"
         if key in used or a in avoid_cc or b in avoid_cc:
             continue
